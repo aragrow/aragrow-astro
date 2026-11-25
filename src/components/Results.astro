@@ -4,17 +4,12 @@ import { caseStudyHref } from '../data/case-studies';
 // Each card links to its case study on /case-studies, where the full label (prior role or
 // client engagement) is shown. Give a card a `label` to also show a pill here.
 // Only the first FEATURED cards show on the homepage; reorder the list to change which ones.
-const FEATURED = 3;
+const FEATURED = 4;
 const results: { label?: string; headline: string; text: string; href: string }[] = [
   {
-    headline: '20 years of finance records moved into four new systems, with reports ready at launch.',
-    text: 'Owned the data migration to Dynamics GP, NetSuite and ADP for about 2,000 employees, including the recruiting data stations need for FCC reporting.',
-    href: caseStudyHref('finance-hr-data-migration'),
-  },
-  {
-    headline: 'Lead developer quit the day after launch. No rollback, no audience impact.',
-    text: 'Brought in a part-time senior WordPress developer within hours and structured a four-month handoff, so the team owned the new site within the first month.',
-    href: caseStudyHref('developer-resignation-after-launch'),
+    headline: '7 TV station sites moved off ColdFusion with zero downtime, ahead of schedule.',
+    text: 'Led the move to one shared WordPress platform through COVID. Pages loaded about 3 times faster, and the newsroom got stories online in half the time.',
+    href: caseStudyHref('coldfusion-to-shared-station-platform'),
   },
   {
     headline: '$125K saved per year. Weekend on-call calls dropped to zero.',
@@ -22,14 +17,24 @@ const results: { label?: string; headline: string; text: string; href: string }[
     href: caseStudyHref('broadcasting-managed-hosting'),
   },
   {
-    headline: 'About 100 hours saved every month across the company.',
-    text: 'Replaced untracked access across 75 business units with a system that has a full audit trail, built by an engineer I mentored into development.',
-    href: caseStudyHref('access-control-new-developer'),
+    headline: 'Lead developer quit the day after launch. No rollback, no audience impact.',
+    text: 'Brought in a part-time senior WordPress developer within hours and structured a four-month handoff, so the team owned the new site within the first month.',
+    href: caseStudyHref('developer-resignation-after-launch'),
   },
   {
     headline: 'From manual releases to a Pantheon Best in WebOps Top 20 team.',
     text: 'Moved 7 news sites to a tracked, three-environment release process that held up through breaking news and weather traffic spikes.',
     href: caseStudyHref('webops-release-process'),
+  },
+  {
+    headline: '20 years of finance records moved into four new systems, with reports ready at launch.',
+    text: 'Owned the data migration to Dynamics GP, NetSuite and ADP for about 2,000 employees, including the recruiting data stations need for FCC reporting.',
+    href: caseStudyHref('finance-hr-data-migration'),
+  },
+  {
+    headline: 'About 100 hours saved every month across the company.',
+    text: 'Replaced untracked access across 75 business units with a system that has a full audit trail, built by an engineer I mentored into development.',
+    href: caseStudyHref('access-control-new-developer'),
   },
   {
     headline: 'Live-site failure on the main news site contained in about an hour.',
