@@ -30,6 +30,141 @@ export interface CaseStudy {
 
 export const caseStudies: CaseStudy[] = [
   {
+    id: 'coldfusion-to-shared-station-platform',
+    title: 'From ColdFusion to One Platform for Seven Stations, Led From Inside the Code',
+    label: 'Prior role · Web Development & Cloud Infrastructure',
+    organization:
+      'My former employer, a family-owned broadcasting company with 7 websites and 5 million page views a month',
+    role: 'Development Team Lead. With no CTO in place, I shared technical decision-making with the network manager.',
+    problem: [
+      "Seven TV station websites ran on a CMS and front end we had built in-house on ColdFusion. Each station's site had grown into its own version, so a feature or fix built for one station had to be rebuilt for the others. Every year, fewer developers knew ColdFusion, which made the platform harder to staff and slower to change.",
+      'Weather raised the stakes. During severe storms, traffic could jump 500% above a normal day with little warning, and that is exactly when viewers need their local station. Then COVID-19 arrived, and the migration had to keep moving while audiences relied on local news more than ever.',
+    ],
+    whatWeDid: [
+      {
+        lead: 'Build once, use seven times.',
+        text: 'We replaced the ColdFusion CMS and front end with one WordPress template that all seven stations shared. Each station controlled its own styles, colors, logos and content. The layout and tools were global, so a feature or fix built once reached every station.',
+      },
+      {
+        lead: 'Plan for the storm.',
+        text: 'We sized the platform for a 500% weather spike instead of an ordinary day. The hosting move and the Git-based release process that supported it are covered in their own case studies, linked below.',
+      },
+      {
+        lead: 'Roll out by risk.',
+        text: 'We started with the station that had the least impact on viewers and revenue, then moved the rest onto the template one at a time. No station went offline during a switch. Owners and viewers went to sleep looking at the old site and woke up to the new one.',
+      },
+      {
+        lead: 'Keep going through COVID.',
+        text: 'The project ran through the pandemic, while the newsrooms were covering it. One day we were an on-site team, and the next we were fully remote, with no time to prepare. We had to learn how to work remotely, and learn it fast, without letting the migration slip.',
+      },
+    ],
+    results: [
+      'Pages loading about 3 times faster for viewers',
+      'Time to get a story onto the website cut in half, with a CMS the newsroom found easier to use',
+      '5 times more tools for the news team, faster to build and faster to use',
+      'All seven stations on one shared template, switched over with zero downtime and the ColdFusion CMS retired',
+      'Features and fixes built once and released to every station',
+      'A platform the team could staff, because WordPress developers are far easier to find than ColdFusion developers',
+      'Finished ahead of schedule, with a team that went fully remote mid-project',
+    ],
+    related: ['broadcasting-managed-hosting', 'webops-release-process', 'developer-resignation-after-launch'],
+  },
+  {
+    id: 'broadcasting-managed-hosting',
+    title: 'From Staffing Crisis to $125K in Annual Savings',
+    label: 'Prior role · Cloud Infrastructure',
+    organization:
+      'My former employer, a family-owned broadcasting company with 7 websites and 5 million page views a month',
+    role: 'Development Team Lead. With no CTO in place, the network manager and I shared that responsibility.',
+    problem: [
+      "Fifteen days before going live, the company's network architect resigned. Its websites and databases ran in its own data center, and traffic was unpredictable. A quiet day could turn into a sudden surge when severe weather or breaking news hit. Replacing the role safely meant hiring two architects, a lead and a backup, at about $110,000 each.",
+    ],
+    whatWeDid: [
+      'Instead of treating it as a hiring problem, I recommended to the IT director that we use it as a chance to rethink hosting. Working with the network manager, we added up the real cost of self-hosting: two architects, infrastructure, a firewall and caching servers. It came to roughly $250,000 a year. We evaluated fully managed hosting providers and moved all seven sites and their databases to the best fit. The provider took over backups, security patching, firewall protection and CDN caching, and absorbed traffic spikes.',
+    ],
+    results: [
+      'About $125,000 saved per year ($125,000 for managed hosting vs. an estimated $250,000 to self-host)',
+      'No need to hire and keep two network architects',
+      'Weekend on-call calls dropped from 2 to 4 per weekend to zero',
+      'Fewer outages and faster pages, even during news and weather spikes',
+    ],
+    quote: {
+      text: 'This has made a huge difference in our lives.',
+      attribution: 'Member of the development team',
+    },
+  },
+  {
+    id: 'developer-resignation-after-launch',
+    title: 'From Sudden Resignation to a Team That Owned the Site',
+    label: 'Prior role · Web Development & Technical Leadership',
+    organization:
+      'My former employer, a family-owned broadcasting company with 7 websites and 5 million page views a month',
+    role: 'Development Team Lead. With no CTO in place, I shared technical decision-making with the network manager.',
+    problem: [
+      'The company chose WordPress as its new CMS, and the whole team was new to it. We hired an experienced WordPress developer to build the first site and to teach the rest of the team along the way. We knew depending on one developer was a risk, and as a company we accepted it. That is why we started with the station that had the least impact on viewers and revenue. Several months later, the site went live on a Monday. On Tuesday morning, his resignation letter, effective immediately, was on my desk. The team was learning WordPress alongside him while still supporting our existing applications, and it wasn\'t up to speed yet. We had a brand-new live site and no one on staff who knew it well.',
+    ],
+    whatWeDid: [
+      {
+        lead: 'Act.',
+        text: 'I went straight to the IT director and got approval to contact a local Minneapolis development agency. Within hours, they sent the resume of a senior WordPress developer available part time.',
+      },
+      {
+        lead: 'Structure the engagement.',
+        text: 'I negotiated a phased arrangement. For the first month, he worked on site three days a week alongside our team, teaching WordPress and our specific build. As the team took on more responsibility, he moved to an advisory role for the rest of a four-month engagement.',
+      },
+    ],
+    results: [
+      'No rollback to the old website',
+      'No impact on the station or its audience',
+      'The team taking ownership of the site within the first month',
+      'A planned four-month consulting cost instead of a rushed hire',
+      'Time to find and hire the right permanent replacement',
+    ],
+    quote: {
+      text: 'Thank you for finding a workable solution in a difficult situation.',
+      attribution: 'Station general manager',
+    },
+  },
+  {
+    id: 'webops-release-process',
+    title: 'From Manual Releases to Best in WebOps',
+    label: 'Prior role · Web Performance & WebOps',
+    organization:
+      'My former employer, a family-owned broadcasting company with 7 websites and 5 million page views a month',
+    role: 'Development Team Lead. With no CTO in place, I shared technical decision-making with the network manager.',
+    problem: [
+      "Our news sites had to stay stable through sudden traffic spikes during breaking news and severe weather. At the same time, our release process was manual. We didn't use Git, had no test environment and made changes by hand. That led to errors, lost time and frustrated users. For years, I had asked for change control and separate development and test environments, but they were never in the budget.",
+    ],
+    whatWeDid: [
+      {
+        lead: 'Choose guardrails.',
+        text: "After deciding to move to managed hosting, we chose Pantheon partly because it is strict. Code can't jump from development straight to the live site. Every change has to pass through development, testing and live environments in order.",
+      },
+      {
+        lead: 'Change how we work.',
+        text: 'We moved all seven sites onto Pantheon and rebuilt our process around it. Every change went through GitHub, so it was tracked. Changes moved through all three environments before reaching the public. We tuned caching and performance so the sites held up under traffic spikes. Instead of working around the platform, we used it the way it was designed.',
+      },
+    ],
+    results: [
+      'A stable platform that held up through news and weather traffic spikes',
+      'Every change tracked and tested before going live',
+      'Fewer release errors and less time lost fixing them',
+      "Our team was named one of Pantheon's Best in WebOps Top 20 in 2023, the first year of the awards",
+      'Full value from the hosting investment, because we used the platform instead of bypassing it',
+    ],
+    related: ['broadcasting-managed-hosting'],
+    sources: [
+      {
+        text: "Pantheon's Best in WebOps Top 20 announcement (2023)",
+        href: 'https://pantheon.io/press-releases/pantheon-announces-best-webops-top-20',
+      },
+      {
+        text: "Pantheon's published case study on this project",
+        href: 'https://pantheon.io/resources/case-studies/hubbard-broadcasting-chooses-wordpress-pantheon-its-digital-news',
+      },
+    ],
+  },
+  {
     id: 'ai-front-desk-cleaning',
     title: 'From Missed Calls to Booked Cleanings',
     label: 'Client engagement · AI Integration · In progress',
@@ -105,62 +240,6 @@ export const caseStudies: CaseStudy[] = [
     ],
   },
   {
-    id: 'developer-resignation-after-launch',
-    title: 'From Sudden Resignation to a Team That Owned the Site',
-    label: 'Prior role · Web Development & Technical Leadership',
-    organization:
-      'My former employer, a family-owned broadcasting company with 7 websites and 5 million page views a month',
-    role: 'Development Team Lead. With no CTO in place, I shared technical decision-making with the network manager.',
-    problem: [
-      'The company chose WordPress as its new CMS, and the whole team was new to it. We hired an experienced WordPress developer to build the first site and to teach the rest of the team along the way. We knew depending on one developer was a risk, and as a company we accepted it. That is why we started with the station that had the least impact on viewers and revenue. Several months later, the site went live on a Monday. On Tuesday morning, his resignation letter, effective immediately, was on my desk. The team was learning WordPress alongside him while still supporting our existing applications, and it wasn\'t up to speed yet. We had a brand-new live site and no one on staff who knew it well.',
-    ],
-    whatWeDid: [
-      {
-        lead: 'Act.',
-        text: 'I went straight to the IT director and got approval to contact a local Minneapolis development agency. Within hours, they sent the resume of a senior WordPress developer available part time.',
-      },
-      {
-        lead: 'Structure the engagement.',
-        text: 'I negotiated a phased arrangement. For the first month, he worked on site three days a week alongside our team, teaching WordPress and our specific build. As the team took on more responsibility, he moved to an advisory role for the rest of a four-month engagement.',
-      },
-    ],
-    results: [
-      'No rollback to the old website',
-      'No impact on the station or its audience',
-      'The team taking ownership of the site within the first month',
-      'A planned four-month consulting cost instead of a rushed hire',
-      'Time to find and hire the right permanent replacement',
-    ],
-    quote: {
-      text: 'Thank you for finding a workable solution in a difficult situation.',
-      attribution: 'Station general manager',
-    },
-  },
-  {
-    id: 'broadcasting-managed-hosting',
-    title: 'From Staffing Crisis to $125K in Annual Savings',
-    label: 'Prior role · Cloud Infrastructure',
-    organization:
-      'My former employer, a family-owned broadcasting company with 7 websites and 5 million page views a month',
-    role: 'Development Team Lead. With no CTO in place, the network manager and I shared that responsibility.',
-    problem: [
-      "Fifteen days before going live, the company's network architect resigned. Its websites and databases ran in its own data center, and traffic was unpredictable. A quiet day could turn into a sudden surge when severe weather or breaking news hit. Replacing the role safely meant hiring two architects, a lead and a backup, at about $110,000 each.",
-    ],
-    whatWeDid: [
-      'Instead of treating it as a hiring problem, I recommended to the IT director that we use it as a chance to rethink hosting. Working with the network manager, we added up the real cost of self-hosting: two architects, infrastructure, a firewall and caching servers. It came to roughly $250,000 a year. We evaluated fully managed hosting providers and moved all seven sites and their databases to the best fit. The provider took over backups, security patching, firewall protection and CDN caching, and absorbed traffic spikes.',
-    ],
-    results: [
-      'About $125,000 saved per year ($125,000 for managed hosting vs. an estimated $250,000 to self-host)',
-      'No need to hire and keep two network architects',
-      'Weekend on-call calls dropped from 2 to 4 per weekend to zero',
-      'Fewer outages and faster pages, even during news and weather spikes',
-    ],
-    quote: {
-      text: 'This has made a huge difference in our lives.',
-      attribution: 'Member of the development team',
-    },
-  },
-  {
     id: 'access-control-new-developer',
     title: 'From Untracked Access to Control in Seconds',
     label: 'Prior role · Database Management & Technical Leadership',
@@ -191,45 +270,6 @@ export const caseStudies: CaseStudy[] = [
       text: 'This has simplified the process of hiring and terminating employees to the point that it takes seconds vs. hours to communicate, track, and execute change.',
       attribution: 'Employee at one of the business units',
     },
-  },
-  {
-    id: 'webops-release-process',
-    title: 'From Manual Releases to Best in WebOps',
-    label: 'Prior role · Web Performance & WebOps',
-    organization:
-      'My former employer, a family-owned broadcasting company with 7 websites and 5 million page views a month',
-    role: 'Development Team Lead. With no CTO in place, I shared technical decision-making with the network manager.',
-    problem: [
-      "Our news sites had to stay stable through sudden traffic spikes during breaking news and severe weather. At the same time, our release process was manual. We didn't use Git, had no test environment and made changes by hand. That led to errors, lost time and frustrated users. For years, I had asked for change control and separate development and test environments, but they were never in the budget.",
-    ],
-    whatWeDid: [
-      {
-        lead: 'Choose guardrails.',
-        text: "After deciding to move to managed hosting, we chose Pantheon partly because it is strict. Code can't jump from development straight to the live site. Every change has to pass through development, testing and live environments in order.",
-      },
-      {
-        lead: 'Change how we work.',
-        text: 'We moved all seven sites onto Pantheon and rebuilt our process around it. Every change went through GitHub, so it was tracked. Changes moved through all three environments before reaching the public. We tuned caching and performance so the sites held up under traffic spikes. Instead of working around the platform, we used it the way it was designed.',
-      },
-    ],
-    results: [
-      'A stable platform that held up through news and weather traffic spikes',
-      'Every change tracked and tested before going live',
-      'Fewer release errors and less time lost fixing them',
-      "Our team was named one of Pantheon's Best in WebOps Top 20 in 2023, the first year of the awards",
-      'Full value from the hosting investment, because we used the platform instead of bypassing it',
-    ],
-    related: ['broadcasting-managed-hosting'],
-    sources: [
-      {
-        text: "Pantheon's Best in WebOps Top 20 announcement (2023)",
-        href: 'https://pantheon.io/press-releases/pantheon-announces-best-webops-top-20',
-      },
-      {
-        text: "Pantheon's published case study on this project",
-        href: 'https://pantheon.io/resources/case-studies/hubbard-broadcasting-chooses-wordpress-pantheon-its-digital-news',
-      },
-    ],
   },
   {
     id: 'aragrow-astro-ai-cms',
