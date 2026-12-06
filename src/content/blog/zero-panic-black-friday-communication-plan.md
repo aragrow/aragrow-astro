@@ -13,7 +13,7 @@ Most online stores have a contact list somewhere. A spreadsheet, a note on someo
 
 A communication plan answers one question before you need it: when something breaks, who do we call, and will they pick up? This post covers what goes in that plan, a layout that works for any size team, and the step most stores skip, which is calling every number before the weekend.
 
-This one is about reaching your own people. Talking to customers during an outage, with pre-written messages and a status page, is the next post in this series.
+This one is about reaching your own people. Talking to customers during an outage, with pre-written messages and a rule for how fast they go out, is covered in [part two](/blog/zero-panic-black-friday-customer-communication-plan).
 
 ## Why it matters on Black Friday and Cyber Monday
 
@@ -189,5 +189,7 @@ The most dangerous hole is the backup who can't actually do anything. A backup w
 ## The plan is the calls
 
 You can't control whether something breaks on Black Friday or Cyber Monday. You can control how fast the right person hears about it. A tested roster turns a stressful hour into a five-minute phone call.
+
+Next in this series: [the customer side of the plan](/blog/zero-panic-black-friday-customer-communication-plan), with three incident levels, channels that still work when the site is down, and seven messages to write before the weekend.
 
 If you'd like help building your communication plan, or a second set of eyes on your Black Friday and Cyber Monday readiness, [get in touch with AraGrow](/contact). We work with store owners and their teams in English and Spanish.

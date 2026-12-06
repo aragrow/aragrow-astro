@@ -600,6 +600,12 @@
       "publishAt": "2026-11-05T19:10:13.016Z",
       "expireAt": null
     },
+    "/blog/zero-panic-black-friday-customer-communication-plan/": {
+      "type": "post",
+      "status": "published",
+      "publishAt": "2026-11-06T14:00:00.000Z",
+      "expireAt": null
+    },
     "/broadcasting/": {
       "type": "page",
       "status": "published",
