@@ -15,7 +15,7 @@ featuredImageAlt: "The RSTC triangle cropped to the Respect section at the lower
 
 <p><strong>1. Value Their Time Above All Else:</strong></p>
 
-<figure class="wp-block-image alignleft size-full is-resized has-custom-border"><img src="/images/blog/rstc-1-e1746564855693.webp" alt="RSTC - Respect Block" class="wp-image-1312" style="border-width:5px;border-radius:25px;width:392px;height:auto"/></figure>
+<figure class="wp-block-image alignleft size-full is-resized has-custom-border"><img src="/images/blog/rstc-1-e1746564855693.webp" alt="RSTC - Respect Block" class="wp-image-1312 ci-e09ce9a"/></figure>
 
 <ul class="wp-block-list"><li><strong>Be Punctual:</strong> Always be on time for meetings, calls, and deadlines. Tardiness signals a lack of respect for their schedule.</li>
 

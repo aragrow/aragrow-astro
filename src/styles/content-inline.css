@@ -1,0 +1,201 @@
+/*
+ * Styles that blog posts (mostly WordPress imports) used to set with inline style="" attributes.
+ * They live here so the Content-Security-Policy can drop 'unsafe-inline' from style-src.
+ * !important keeps the old precedence: an inline style beat every stylesheet rule.
+ * Do not add style="" to new posts. Add a class here or in global.css instead.
+ */
+
+/* 4-guide-to-fostering-safety-with-clients-empowering-their-decision, 5-guide-to-building-trust-with-clients-the-bridge-to-partnership, 6-guide-to-recognizing-client-readiness-for-the-sale-the-response-youre-waiting-for, 8-monthly-potential-client-contact-schedule-nurturing-the-relationship */
+.ci-0040a9a {
+  border-width: 5px !important;
+  border-radius: 25px !important;
+}
+
+/* architecting-trust-how-ai-thinks, architecting-trust-stealth-frontier */
+.ci-0c27146 {
+  font-size: 15.5px !important;
+  margin-bottom: 12px !important;
+}
+
+/* architecting-trust-readiness-assessment */
+.ci-0d69e4b {
+  margin-top: 8px !important;
+}
+
+/* unlocking-the-power-of-local-llms-my-learning-ongoing-adventure */
+.ci-0e03f3a {
+  border-width: 5px !important;
+}
+
+/* architecting-trust-when-ai-can-act */
+.ci-0e52461 {
+  font-size: 15.5px !important;
+  margin-bottom: 6px !important;
+}
+
+/* 1-introducing-myself-to-a-client-approach */
+.ci-1575403 {
+  border-width: 5px !important;
+  border-radius: 25px !important;
+  width: 391px !important;
+  height: auto !important;
+}
+
+/* ai-technical-debt */
+.ci-15df737 {
+  margin-top: var(--wp--preset--spacing--20) !important;
+  margin-right: var(--wp--preset--spacing--20) !important;
+  margin-bottom: var(--wp--preset--spacing--20) !important;
+  margin-left: var(--wp--preset--spacing--20) !important;
+}
+
+/* ditching-the-desk-how-spain-and-maybe-europe-will-supercharge-my-work-life */
+.ci-20cc783 {
+  margin-top: 0 !important;
+  padding-top: 6vw !important;
+  padding-right: 6vw !important;
+  padding-bottom: 6vw !important;
+  padding-left: 6vw !important;
+}
+
+/* ai-wrote-my-react-app-you-wont-believe-what-happened */
+.ci-2dde9dd {
+  border-width: 1px !important;
+  border-radius: 2px !important;
+}
+
+/* embarking-on-an-ai-safari-explore-technology-from-virtualbox-to-llms */
+.ci-36c2439 {
+  margin-right: var(--wp--preset--spacing--80) !important;
+  margin-left: var(--wp--preset--spacing--80) !important;
+}
+
+/* architecting-trust-executive-playbook, architecting-trust-measuring-trust, architecting-trust-when-ai-can-act */
+.ci-4dacb1e {
+  font-size: 15.5px !important;
+}
+
+/* architecting-trust-how-ai-thinks */
+.ci-5e1b3c9 {
+  font-size: 15.5px !important;
+  margin-top: 12px !important;
+}
+
+/* how-i-lost-my-ai-virginity-at-56-building-my-first-wordpress-plugin */
+.ci-5ec0c73 {
+  margin-top: 0 !important;
+  margin-right: var(--wp--preset--spacing--40) !important;
+  margin-bottom: 0 !important;
+  margin-left: var(--wp--preset--spacing--40) !important;
+  padding-right: var(--wp--preset--spacing--60) !important;
+  padding-left: var(--wp--preset--spacing--60) !important;
+}
+
+/* architecting-trust-introduction-four-questions */
+.ci-6154b69 {
+  color: var(--ochre) !important;
+}
+
+/* 7-guide-to-navigating-no-or-not-now-respecting-the-clients-decision-maintaining-alignment */
+.ci-63d8217 {
+  border-width: 2px !important;
+  border-radius: 25px !important;
+}
+
+/* 2-rstc-method-one-page-document */
+.ci-72e2fa1 {
+  margin-right: var(--wp--preset--spacing--50) !important;
+  margin-left: 0 !important;
+}
+
+/* architecting-trust-executive-playbook, architecting-trust-stealth-frontier */
+.ci-784e591 {
+  margin-top: 24px !important;
+}
+
+/* ditching-the-desk-how-spain-and-maybe-europe-will-supercharge-my-work-life */
+.ci-7fb0949 {
+  height: 8vw !important;
+}
+
+/* ai-technical-debt */
+.ci-921bc46 {
+  aspect-ratio: 3/2 !important;
+  object-fit: cover !important;
+  width: 400px !important;
+}
+
+/* unlocking-the-power-of-local-llms-my-learning-ongoing-adventure */
+.ci-b3be55a {
+  border-width: 5px !important;
+  aspect-ratio: 1 !important;
+  object-fit: cover !important;
+}
+
+/* architecting-trust-executive-playbook, architecting-trust-measuring-trust */
+.ci-bec1970 {
+  font-size: 15.5px !important;
+  margin-bottom: 8px !important;
+}
+
+/* 2-rstc-method-one-page-document */
+.ci-c2c07b4 {
+  border-width: 5px !important;
+  border-radius: 25px !important;
+  width: auto !important;
+  height: 300px !important;
+}
+
+/* unlocking-the-power-of-local-llms-my-learning-ongoing-adventure */
+.ci-c73902d {
+  margin-top: 0 !important;
+  margin-right: 0 !important;
+  margin-bottom: 0 !important;
+  margin-left: 0 !important;
+}
+
+/* architecting-trust-measuring-trust */
+.ci-d4af46d {
+  margin-top: 30px !important;
+}
+
+/* architecting-trust-prompt-injection */
+.ci-d765655 {
+  font-size: 15.5px !important;
+  margin-bottom: 10px !important;
+}
+
+/* architecting-trust-introduction-four-questions */
+.ci-d9eea44 {
+  margin-top: 28px !important;
+}
+
+/* 3-guide-to-fostering-respect-with-clients-the-foundation */
+.ci-e09ce9a {
+  border-width: 5px !important;
+  border-radius: 25px !important;
+  width: 392px !important;
+  height: auto !important;
+}
+
+/* unlocking-the-power-of-local-llms-my-learning-ongoing-adventure */
+.ci-e761e40 {
+  border-width: 5px !important;
+  width: 332px !important;
+  height: auto !important;
+}
+
+/* architecting-trust-readiness-assessment */
+.ci-ec0f7ff {
+  margin-top: 0 !important;
+}
+
+/* 2-rstc-method-one-page-document */
+.ci-f7b6743 {
+  border-radius: 12px !important;
+}
+
+/* architecting-trust-how-ai-thinks */
+.ci-ffc6f7f {
+  margin-top: 22px !important;
+}

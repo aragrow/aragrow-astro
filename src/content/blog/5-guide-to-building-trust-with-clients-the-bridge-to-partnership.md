@@ -31,7 +31,7 @@ featuredImageAlt: "The RSTC triangle cropped to the Trust section in the middle,
 <li><strong>Meet Deadlines:</strong> Consistently meeting agreed-upon timelines (or proactively communicating <em>well in advance</em> if a deadline needs to shift, explaining why) shows you respect their plans and can manage expectations reliably.</li>
 </ul>
 
-<figure class="wp-block-image alignright size-full has-custom-border"><img src="/images/blog/rstc-1-e1746565391283.webp" alt="RSTC Trust Block" class="wp-image-1318" style="border-width:5px;border-radius:25px"/></figure>
+<figure class="wp-block-image alignright size-full has-custom-border"><img src="/images/blog/rstc-1-e1746565391283.webp" alt="RSTC Trust Block" class="wp-image-1318 ci-0040a9a"/></figure>
 
 <p><strong>2. Demonstrate Competence Through Action (Leveraging "This is my Resume" &amp; "This is Me"):</strong></p>
 
@@ -83,8 +83,4 @@ featuredImageAlt: "The RSTC triangle cropped to the Trust section in the middle,
 <h3 class="wp-block-heading">If this post is resonating with you, keep reading — the posts below could help you take the next step.</h3>
 
 
-<style>
-.attachment-large{
-max-height: 300px;
-}
-</style>
+<link rel="stylesheet" href="/styles/blog/5-guide-to-building-trust-with-clients-the-bridge-to-partnership.css">

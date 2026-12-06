@@ -12,6 +12,8 @@ const hasAnalytics = Boolean(gaId || gtmId);
       role="dialog"
       aria-live="polite"
       aria-label="Cookie consent"
+      data-ga-id={gaId}
+      data-gtm-id={gtmId}
       hidden
     >
       <div class="consent-inner">
@@ -34,8 +36,14 @@ const hasAnalytics = Boolean(gaId || gtmId);
       </div>
     </div>
 
-    <script is:inline define:vars={{ gaId, gtmId }}>
+    <script>
+      // Bundled by Astro into an external file (no inline script), so the CSP needs no 'unsafe-inline'.
+      // The analytics IDs come from data attributes on the banner.
       (function () {
+        var banner = document.getElementById('consent-banner');
+        if (!banner) return;
+        var gaId = banner.dataset.gaId || '';
+        var gtmId = banner.dataset.gtmId || '';
         var KEY = 'aragrow-consent';
         var SNOOZE_KEY = 'aragrow-consent-snooze-until';
         var SNOOZE_MS = 5 * 60 * 1000; // 5 minutes
@@ -123,83 +131,83 @@ const hasAnalytics = Boolean(gaId || gtmId);
         }
       })();
     </script>
-
-    <style>
-      .consent-banner {
-        position: fixed; left: 16px; right: 16px; bottom: 16px;
-        background: var(--card); color: var(--text);
-        border: 1px solid var(--border); border-radius: 18px;
-        box-shadow:
-          0 1px 0 rgba(255,255,255,0.6) inset,
-          0 18px 40px -12px rgba(123,24,24,0.25),
-          0 4px 12px rgba(0,0,0,0.08);
-        padding: 18px 22px; z-index: 9999;
-        max-width: 680px; margin: 0 auto;
-        font-size: 0.92rem;
-        animation: consent-rise 0.45s cubic-bezier(0.2, 0.8, 0.2, 1.05);
-      }
-      .consent-banner[hidden] { display: none; }
-
-      @keyframes consent-rise {
-        0%   { transform: translateY(120%); opacity: 0; }
-        70%  { transform: translateY(-6px); opacity: 1; }
-        100% { transform: translateY(0); opacity: 1; }
-      }
-
-      .consent-inner {
-        display: flex; align-items: center; gap: 18px; flex-wrap: wrap;
-      }
-      .consent-cookie {
-        font-size: 2rem; line-height: 1; flex-shrink: 0;
-        display: inline-block; transform-origin: 50% 70%;
-        animation: cookie-wobble 3.2s ease-in-out infinite;
-      }
-      @keyframes cookie-wobble {
-        0%, 100% { transform: rotate(-6deg); }
-        50%      { transform: rotate(6deg); }
-      }
-      .consent-text {
-        flex: 1 1 280px; margin: 0; line-height: 1.5;
-      }
-      .consent-text strong {
-        display: block; font-weight: 600; color: var(--text);
-        margin-bottom: 2px; font-size: 1.02em;
-      }
-      .consent-sub { color: var(--muted); font-size: 0.88em; }
-      .consent-sub a {
-        color: var(--teal-text); text-decoration: underline;
-        text-underline-offset: 2px;
-      }
-
-      .consent-actions { display: flex; gap: 10px; flex-shrink: 0; }
-      .consent-btn {
-        appearance: none; cursor: pointer; font: inherit; font-weight: 500;
-        padding: 9px 20px; border-radius: 999px;
-        border: 1px solid var(--border); background: transparent; color: var(--muted);
-        transition: background 0.18s, color 0.18s, transform 0.18s, border-color 0.18s;
-      }
-      .consent-btn:hover { color: var(--text); border-color: var(--text); }
-      .consent-btn:active { transform: translateY(1px); }
-
-      .consent-accept {
-        background: var(--teal); color: #fff; border-color: var(--teal);
-        box-shadow: 0 2px 8px rgba(123,24,24,0.25);
-      }
-      .consent-accept:hover {
-        background: var(--teal-text); color: #fff; border-color: var(--teal-text);
-        box-shadow: 0 4px 12px rgba(123,24,24,0.35);
-      }
-
-      @media (prefers-reduced-motion: reduce) {
-        .consent-banner { animation: none; }
-        .consent-cookie { animation: none; }
-        .consent-btn { transition: none; }
-      }
-
-      @media (max-width: 520px) {
-        .consent-actions { width: 100%; justify-content: stretch; }
-        .consent-btn { flex: 1; }
-      }
-    </style>
   </>
 )}
+
+<style>
+  .consent-banner {
+    position: fixed; left: 16px; right: 16px; bottom: 16px;
+    background: var(--card); color: var(--text);
+    border: 1px solid var(--border); border-radius: 18px;
+    box-shadow:
+      0 1px 0 rgba(255,255,255,0.6) inset,
+      0 18px 40px -12px rgba(123,24,24,0.25),
+      0 4px 12px rgba(0,0,0,0.08);
+    padding: 18px 22px; z-index: 9999;
+    max-width: 680px; margin: 0 auto;
+    font-size: 0.92rem;
+    animation: consent-rise 0.45s cubic-bezier(0.2, 0.8, 0.2, 1.05);
+  }
+  .consent-banner[hidden] { display: none; }
+
+  @keyframes consent-rise {
+    0%   { transform: translateY(120%); opacity: 0; }
+    70%  { transform: translateY(-6px); opacity: 1; }
+    100% { transform: translateY(0); opacity: 1; }
+  }
+
+  .consent-inner {
+    display: flex; align-items: center; gap: 18px; flex-wrap: wrap;
+  }
+  .consent-cookie {
+    font-size: 2rem; line-height: 1; flex-shrink: 0;
+    display: inline-block; transform-origin: 50% 70%;
+    animation: cookie-wobble 3.2s ease-in-out infinite;
+  }
+  @keyframes cookie-wobble {
+    0%, 100% { transform: rotate(-6deg); }
+    50%      { transform: rotate(6deg); }
+  }
+  .consent-text {
+    flex: 1 1 280px; margin: 0; line-height: 1.5;
+  }
+  .consent-text strong {
+    display: block; font-weight: 600; color: var(--text);
+    margin-bottom: 2px; font-size: 1.02em;
+  }
+  .consent-sub { color: var(--muted); font-size: 0.88em; }
+  .consent-sub a {
+    color: var(--teal-text); text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  .consent-actions { display: flex; gap: 10px; flex-shrink: 0; }
+  .consent-btn {
+    appearance: none; cursor: pointer; font: inherit; font-weight: 500;
+    padding: 9px 20px; border-radius: 999px;
+    border: 1px solid var(--border); background: transparent; color: var(--muted);
+    transition: background 0.18s, color 0.18s, transform 0.18s, border-color 0.18s;
+  }
+  .consent-btn:hover { color: var(--text); border-color: var(--text); }
+  .consent-btn:active { transform: translateY(1px); }
+
+  .consent-accept {
+    background: var(--teal); color: #fff; border-color: var(--teal);
+    box-shadow: 0 2px 8px rgba(123,24,24,0.25);
+  }
+  .consent-accept:hover {
+    background: var(--teal-text); color: #fff; border-color: var(--teal-text);
+    box-shadow: 0 4px 12px rgba(123,24,24,0.35);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .consent-banner { animation: none; }
+    .consent-cookie { animation: none; }
+    .consent-btn { transition: none; }
+  }
+
+  @media (max-width: 520px) {
+    .consent-actions { width: 100%; justify-content: stretch; }
+    .consent-btn { flex: 1; }
+  }
+</style>

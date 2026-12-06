@@ -43,7 +43,7 @@ const SURVEY_URL = `https://api.leadconnectorhq.com/widget/survey/${SURVEY_ID}`;
       <div class="sa-survey">
         <iframe
           src={SURVEY_URL}
-          style="border:none;width:100%;display:block;min-height:640px;"
+          class="sa-survey-frame"
           scrolling="no"
           id={SURVEY_ID}
           title="Technology self-assessment"
@@ -81,6 +81,7 @@ const SURVEY_URL = `https://api.leadconnectorhq.com/widget/survey/${SURVEY_ID}`;
 </script>
 
 <style>
+  .sa-survey-frame { border: none; width: 100%; display: block; min-height: 640px; }
   /* ── Page header ── */
   .sa-header {
     background: linear-gradient(160deg, #5a1010 0%, #4a0c0c 55%, #3b0a0a 100%);

@@ -11,7 +11,7 @@ featuredImageAlt: "Triangle diagram of the RSTC method, with Respect and Safety 
 ---
 <p><strong>Building Successful Partnerships: My Approach to Client Relationships</strong></p>
 
-<iframe style="border-radius:12px" src="https://open.spotify.com/embed/episode/5lNsA8DnD9uL2SCn8M3oUE?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<iframe class="ci-f7b6743" src="https://open.spotify.com/embed/episode/5lNsA8DnD9uL2SCn8M3oUE?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
 <p>In the complex world of IT and technology, success isn't just about the right software or infrastructure; it's fundamentally about the right partnership. My approach to working with clients is built step-by-step, much like building a strong and reliable structure, much like the Pyramids in Egipt. I find that the most productive and valuable outcomes are achieved when we establish a solid foundation together.</p>
 
@@ -21,7 +21,7 @@ featuredImageAlt: "Triangle diagram of the RSTC method, with Respect and Safety 
 
 <h2 class="wp-block-heading has-text-align-left"><strong>The Foundation: Respect and Safety</strong></h2>
 
-<figure class="wp-block-image alignleft size-large is-resized has-custom-border is-style-default" style="margin-right:var(--wp--preset--spacing--50);margin-left:0"><img src="/images/blog/rstc-1024x963.webp" alt="Respect-Safety-Trust-Client Method" class="wp-image-1217" style="border-width:5px;border-radius:25px;width:auto;height:300px"/></figure>
+<figure class="wp-block-image alignleft size-large is-resized has-custom-border is-style-default ci-72e2fa1"><img src="/images/blog/rstc-1024x963.webp" alt="Respect-Safety-Trust-Client Method" class="wp-image-1217 ci-c2c07b4"/></figure>
 
 <ul class="wp-block-list"><li>At the base of any successful partnership are Respect and Safety. These aren't just abstract concepts; they are the essential groundwork for how we interact.</li>
 

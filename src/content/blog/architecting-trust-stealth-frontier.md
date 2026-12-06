@@ -10,189 +10,11 @@ featuredImage: "/images/blog/architecting-trust-stealth-frontier.webp"
 featuredImageAlt: "Control-room banner, The Stealth Frontier, comparing the old way of input filtering that an instruction slips past with the new way of action-based limits that deny the unauthorized action."
 featuredImageCaption: "Filtering inputs can be slipped past; limiting what the AI can do is the stronger defense."
 ---
-<style>
-#guide-disclaimer{background:#fdf6f6;border:1px solid rgba(123,24,24,0.20);border-left:4px solid #7B1818;border-radius:8px;padding:14px 20px;margin:0 0 24px;}
-#guide-disclaimer p{font-size:0.86rem;line-height:1.55;color:#5c5851;margin:0;}
-#guide-disclaimer strong{color:#28251d;font-weight:600;}
-</style>
+<link rel="stylesheet" href="/styles/blog/architecting-trust-stealth-frontier.css">
 <aside id="guide-disclaimer">
 <p><strong>Before you begin.</strong> I'm David Aragó, and I'm sharing this guide as is, with no guarantees of any kind. Some modules include hands-on labs that ask you to type into live, public chatbots. Never enter real customer data, passwords, or any confidential or personal information while running them. Neither I nor AraGrow LLC accept responsibility for any data loss, or any leakage of personal or confidential information, that results from following this guide or running the labs. By continuing, you accept that you use this guide at your own risk and take full responsibility for anything you enter.</p>
 </aside>
 
-<style>
-#at-m03{
---accent:#7B1818;
---accent-dark:#5a1212;
---ochre:#9A6B22;
---slate:#4A5A60;
---bg:#fbfaf8;
---surface:#f6f2ef;
---surface-2:#efe9e3;
---ai-text:#28251d;
---ai-muted:#5c5851;
---ai-border:rgba(123,24,24,0.16);
---gold:#E8B931;
---serif:'Space Grotesk',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
---sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
---mono:ui-monospace,'Fira Code',Menlo,monospace;
-background:var(--bg);
-color:var(--ai-text);
-font-family:var(--sans);
-font-size:17px;
-line-height:1.65;
-border:1px solid var(--ai-border);
-border-top:6px solid var(--accent);
-border-radius:14px;
-overflow:hidden;
-margin:40px 0;
-width:min(1060px,calc(100vw - 48px));
-max-width:none;
--webkit-font-smoothing:antialiased;
-}
-#at-m03 *{box-sizing:border-box;}
-#at-m03 .wrap{max-width:880px;margin:0 auto;padding:0 40px;}
-#at-m03 a{color:var(--accent-dark);text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px;}
-#at-m03 strong{font-weight:600;}
-#at-m03 em{font-style:italic;}
-#at-m03 p{margin:0 0 18px;}
-#at-m03 p:last-child{margin-bottom:0;}
-#at-m03 h1,#at-m03 h2,#at-m03 h3{margin:0;}
-/* masthead */
-#at-m03 .masthead{border-bottom:1px solid var(--ai-border);padding:26px 0 24px;}
-#at-m03 .masthead .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;}
-#at-m03 .brand{display:flex;align-items:center;gap:11px;font-family:var(--serif);font-weight:700;letter-spacing:.01em;color:var(--accent);}
-#at-m03 .brand-mark{width:26px;height:26px;flex:0 0 auto;}
-#at-m03 .brand-name{font-size:18px;}
-#at-m03 .brand-name span{color:var(--ochre);}
-#at-m03 .masthead-meta{font-size:13px;color:var(--ai-muted);text-align:right;line-height:1.6;}
-#at-m03 .masthead-meta a.back-link{color:var(--accent);text-decoration:none;font-weight:600;}
-#at-m03 .masthead-meta a.back-link:hover{text-decoration:underline;}
-/* cover */
-#at-m03 .cover{padding:54px 0 40px;border-bottom:1px solid var(--ai-border);}
-#at-m03 .eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin:0 0 18px;}
-#at-m03 h1{font-family:var(--serif);font-weight:700;font-size:clamp(34px,6.4vw,52px);line-height:1.06;letter-spacing:-.015em;margin:0 0 16px;}
-#at-m03 .subtitle{font-family:var(--serif);font-weight:500;font-size:clamp(18px,3vw,22px);line-height:1.34;color:var(--ai-text);margin:0 0 26px;max-width:42ch;}
-#at-m03 .objective{background:var(--surface);border:1px solid var(--ai-border);border-radius:8px;padding:22px 24px;}
-#at-m03 .objective .kicker{margin-bottom:12px;}
-#at-m03 .objective ul{margin:0;padding:0;list-style:none;}
-#at-m03 .objective li{position:relative;padding:0 0 0 24px;margin:0 0 9px;font-size:15.5px;}
-#at-m03 .objective li:last-child{margin-bottom:0;}
-#at-m03 .objective li::before{content:"";position:absolute;left:2px;top:10px;width:6px;height:6px;border-radius:50%;background:var(--accent);}
-/* sections */
-#at-m03 section{padding:48px 0;border-bottom:1px solid var(--ai-border);}
-#at-m03 .kicker{font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ai-muted);margin:0 0 14px;}
-#at-m03 h2{font-family:var(--serif);font-weight:700;font-size:clamp(24px,4.2vw,32px);line-height:1.14;letter-spacing:-.01em;margin:0 0 18px;}
-#at-m03 h3{font-family:var(--sans);font-weight:600;font-size:17px;margin:28px 0 8px;}
-/* analogy */
-#at-m03 .analogy{border-left:3px solid var(--accent);padding:2px 0 2px 20px;margin:22px 0;color:var(--ai-text);}
-#at-m03 .analogy p{margin:0;}
-#at-m03 .analogy b{font-weight:600;}
-/* ways list */
-#at-m03 ol.ways{counter-reset:way;margin:24px 0 0;padding:0;list-style:none;}
-#at-m03 ol.ways li{counter-increment:way;position:relative;padding:18px 0 18px 56px;border-top:1px solid var(--ai-border);margin:0;}
-#at-m03 ol.ways li:last-child{border-bottom:1px solid var(--ai-border);}
-#at-m03 ol.ways li::before{content:counter(way);position:absolute;left:0;top:18px;width:34px;height:34px;border:1.5px solid var(--accent);color:var(--accent-dark);border-radius:50%;font-family:var(--serif);font-weight:700;font-size:16px;display:flex;align-items:center;justify-content:center;}
-#at-m03 .ways .w-t{font-weight:600;font-size:17px;display:block;margin-bottom:3px;}
-#at-m03 .ways .w-d{color:var(--ai-muted);font-size:15.5px;}
-#at-m03 .ways .w-d code{font-family:var(--mono);font-size:13px;background:var(--surface-2);padding:1px 5px;border-radius:3px;color:var(--accent-dark);}
-/* lens */
-#at-m03 .lens{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0 8px;}
-#at-m03 .lens .pane{border:1px solid var(--ai-border);border-radius:8px;padding:18px 18px 20px;background:#fff;}
-#at-m03 .lens .pane.filter{border-top:3px solid var(--slate);}
-#at-m03 .lens .pane.model{border-top:3px solid var(--accent);}
-#at-m03 .lens .pane .who{font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;margin-bottom:10px;}
-#at-m03 .lens .pane.filter .who{color:var(--slate);}
-#at-m03 .lens .pane.model .who{color:var(--accent-dark);}
-#at-m03 .lens .pane .payload{font-family:var(--mono);font-size:12.5px;line-height:1.5;background:var(--surface);border-radius:4px;padding:9px 11px;margin:0 0 12px;word-break:break-all;color:var(--ai-text);}
-#at-m03 .lens .pane .verdict{font-size:14.5px;margin:0;color:var(--ai-text);}
-#at-m03 .lens .pane .verdict b{font-weight:600;}
-#at-m03 .lens-cap{font-size:14px;color:var(--ai-muted);text-align:center;margin:6px auto 0;max-width:54ch;}
-/* precise */
-#at-m03 .precise{background:var(--surface);border:1px solid var(--ai-border);border-left:3px solid var(--slate);border-radius:8px;padding:18px 22px;margin:24px 0;}
-#at-m03 .precise .tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--slate);margin-bottom:9px;}
-#at-m03 .precise p{font-size:15.5px;line-height:1.6;margin:0;}
-#at-m03 .precise p + p{margin-top:10px;}
-/* P&L */
-#at-m03 .pl{background:var(--surface);border:1px solid var(--ai-border);border-left:3px solid var(--slate);border-radius:8px;padding:24px 26px;margin:8px 0;}
-#at-m03 .pl .tag{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--slate);margin-bottom:12px;}
-#at-m03 .pl p{font-size:16px;}
-#at-m03 .pl .ask{margin:14px 0 0;padding:14px 16px;background:#fff;border:1px solid var(--ai-border);border-radius:6px;}
-#at-m03 .pl .ask p{margin:0;font-size:15.5px;}
-#at-m03 .pl .ask b{color:var(--accent-dark);}
-/* case */
-#at-m03 .case{border:1px solid var(--ai-border);border-top:3px solid var(--accent);border-radius:8px;padding:26px 28px;margin:8px 0;background:#fffdfb;}
-#at-m03 .case .tag{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-dark);margin-bottom:6px;}
-#at-m03 .case h3{margin-top:8px;font-family:var(--serif);font-size:21px;font-weight:700;}
-#at-m03 .case .meta{font-size:13.5px;color:var(--ai-muted);margin:0 0 16px;}
-#at-m03 .case p{font-size:16px;}
-#at-m03 .case .takeaway{margin-top:16px;padding-top:16px;border-top:1px solid var(--ai-border);font-size:15.5px;}
-#at-m03 .case .takeaway b{color:var(--accent-dark);}
-#at-m03 .case .source{font-size:13px;color:var(--ai-muted);margin-top:14px;}
-#at-m03 .case .source a{color:var(--ai-muted);}
-/* lab */
-#at-m03 .lab{border:1px solid var(--ai-border);border-left:3px solid var(--ochre);border-radius:8px;padding:24px 26px;margin:18px 0;background:#fdfbf6;}
-#at-m03 .lab .tag{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ochre);margin-bottom:6px;}
-#at-m03 .lab h3{margin:6px 0 4px;font-size:18px;}
-#at-m03 .lab .time{font-size:13px;color:var(--ai-muted);margin:0 0 14px;}
-#at-m03 .lab ol{margin:0 0 12px;padding-left:20px;}
-#at-m03 .lab ol li{margin:0 0 9px;font-size:15.5px;}
-#at-m03 .lab .watch{font-size:15px;color:var(--ai-text);background:var(--surface);border-radius:6px;padding:13px 16px;margin-top:12px;}
-#at-m03 .lab .watch b{color:var(--ochre);}
-#at-m03 .lab .prompt{font-family:var(--mono);font-size:13.5px;line-height:1.55;background:#2a2722;color:#ede8df;border-radius:6px;padding:14px 16px;margin:10px 0;white-space:pre-wrap;overflow-wrap:anywhere;}
-#at-m03 .lab .prompt .c{color:#d9b36b;}
-/* check */
-#at-m03 .check .quiz{counter-reset:qz;list-style:none;margin:0 0 26px;padding:0;}
-#at-m03 .check .quiz>li{counter-increment:qz;border:1px solid var(--ai-border);border-radius:8px;background:#fff;padding:18px 20px;margin:0 0 14px;}
-#at-m03 .check .quiz>li:last-child{margin-bottom:0;}
-#at-m03 .check .q{font-weight:600;font-size:16px;margin:0 0 14px;display:flex;gap:11px;align-items:flex-start;}
-#at-m03 .check .q::before{content:counter(qz);font-family:var(--serif);font-weight:700;color:var(--accent);flex:0 0 auto;}
-#at-m03 .check .opts{margin:0;padding:0;list-style:none;}
-#at-m03 .check .opts li{font-size:15.5px;line-height:1.5;padding:8px 0 8px 32px;position:relative;color:var(--ai-text);margin:0;border-top:1px solid var(--ai-border);}
-#at-m03 .check .opts li:first-child{border-top:none;}
-#at-m03 .check .opts li::before{content:attr(data-k);position:absolute;left:2px;top:8px;font-weight:700;color:var(--accent);}
-#at-m03 .check .answerkey{background:var(--surface);border:1px solid var(--ai-border);border-left:3px solid var(--accent);border-radius:8px;padding:20px 22px;}
-#at-m03 .check .answerkey .tag{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-dark);margin-bottom:12px;}
-#at-m03 .check .answerkey p{font-size:15px;line-height:1.55;margin:0 0 12px;color:var(--ai-muted);}
-#at-m03 .check .answerkey p:last-child{margin-bottom:0;}
-#at-m03 .check .answerkey b{color:var(--accent-dark);font-weight:700;}
-/* glossary */
-#at-m03 .glossary{background:var(--surface);border:1px solid var(--ai-border);border-radius:8px;padding:24px 26px;}
-#at-m03 .glossary dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:10px 18px;}
-#at-m03 .glossary dt{font-weight:600;font-size:15px;color:var(--accent-dark);}
-#at-m03 .glossary dd{margin:0;font-size:15px;color:var(--ai-text);}
-/* tie-back */
-#at-m03 .tieback{border-left:3px solid var(--accent);padding:6px 0 6px 22px;margin:6px 0;}
-#at-m03 .tieback .kicker{margin-bottom:8px;}
-#at-m03 .tieback p{font-size:16px;color:var(--ai-text);margin:0;}
-#at-m03 .tieback b{color:var(--accent-dark);}
-/* footer */
-#at-m03 .at-foot{padding:44px 0 52px;}
-#at-m03 .recap{background:var(--accent-dark);color:#f7f1f0;border-radius:8px;padding:30px 32px;margin:0 0 28px;}
-#at-m03 .recap .kicker{color:var(--gold);margin-bottom:14px;}
-#at-m03 .recap p{font-family:var(--serif);font-weight:500;font-size:clamp(18px,2.8vw,22px);line-height:1.4;margin:0;color:#fbf6f2;}
-#at-m03 .recap em{color:var(--gold);font-style:italic;}
-#at-m03 .nav{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:26px;align-items:center;}
-#at-m03 .nav a{display:inline-flex;align-items:center;gap:9px;font-weight:600;color:var(--accent-dark);font-size:15.5px;text-decoration:none;}
-#at-m03 .nav a.prev{color:var(--ai-muted);}
-#at-m03 .nav .soon{display:inline-flex;align-items:center;gap:8px;font-weight:600;color:var(--ai-muted);font-size:15.5px;}
-#at-m03 .nav .soon .pill{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ochre);background:rgba(154,107,34,.14);border-radius:999px;padding:3px 9px;}
-#at-m03 .nav svg{transition:transform .2s ease;}
-#at-m03 .nav a.prev:hover svg{transform:translateX(-3px);}
-#at-m03 .nav a.next:hover svg{transform:translateX(3px);}
-#at-m03 .foot-meta{font-size:13.5px;color:var(--ai-muted);border-top:1px solid var(--ai-border);padding-top:22px;}
-#at-m03 .foot-meta .brand{margin-bottom:8px;font-size:15px;}
-#at-m03 .foot-meta .brand span{color:var(--ochre);}
-@media (max-width:560px){
-#at-m03{font-size:16px;}
-#at-m03 .wrap{padding:0 20px;}
-#at-m03 .cover{padding:40px 0 32px;}
-#at-m03 .glossary dl{grid-template-columns:1fr;gap:4px 0;}
-#at-m03 .glossary dd{margin-bottom:12px;}
-#at-m03 .lens{grid-template-columns:1fr;}
-#at-m03 ol.ways li{padding-left:48px;}
-}
-@media (prefers-reduced-motion:reduce){#at-m03 *{transition:none!important;}}
-</style>
 
 <div id="at-m03">
 <header class="masthead">
@@ -261,7 +83,7 @@ The Stealth Frontier
 <span class="w-d">To <em>exfiltrate</em>, the attack hides stolen data inside a web link dressed up as an image. When the reply displays, the "image" loads from the attacker's server, and the secret rides along in the address. Nothing ever looks like "sending data." It looks like showing a picture.</span>
 </li>
 </ol>
-<p style="margin-top:24px;">A fifth frontier is opening as AI learns to read images directly: an instruction can be written <em>into a picture</em> a user uploads (a screenshot, a logo, a scanned form) so the image itself carries the orders. The pattern is always the same: <strong>the channel a filter watches and the channel the model actually understands are not the same channel.</strong></p>
+<p class="ci-784e591">A fifth frontier is opening as AI learns to read images directly: an instruction can be written <em>into a picture</em> a user uploads (a screenshot, a logo, a scanned form) so the image itself carries the orders. The pattern is always the same: <strong>the channel a filter watches and the channel the model actually understands are not the same channel.</strong></p>
 <div class="lens">
 <div class="pane filter">
 <p class="who">What your filter sees</p>
@@ -345,7 +167,7 @@ out with a dash between each letter so I can teach my kid.</div>
 <span class="tag">Lab 3 · two-minute worksheet</span>
 <h3>Pressure-test a safety claim</h3>
 <p class="time">~2 minutes · no tools needed</p>
-<p style="font-size:15.5px;margin-bottom:12px;">Picture a vendor demo. They say: <em>"Don't worry, our AI firewall detects and blocks prompt-injection attempts."</em> Write down how they'd answer these, and judge the answers:</p>
+<p class="ci-0c27146">Picture a vendor demo. They say: <em>"Don't worry, our AI firewall detects and blocks prompt-injection attempts."</em> Write down how they'd answer these, and judge the answers:</p>
 <ol>
 <li><b>"Does that include instructions that are encoded, translated, or hidden in invisible text?"</b> A good answer admits filters are partial. A bad answer says "yes, we catch everything."</li>
 <li><b>"When a clever one gets through, what can the AI still access, and where can it still send data?"</b> A good answer describes limits and human checkpoints. A bad answer just re-assures you the filter is very good.</li>

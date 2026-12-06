@@ -31,7 +31,7 @@ featuredImageAlt: "Dark login screen of a demo app called Nexus Interactive, wit
 
 <h3 class="wp-block-heading">How I Used AI</h3>
 
-<figure class="wp-block-image alignleft size-medium has-custom-border"><img src="/images/blog/WhatsApp-Image-2025-05-14-at-07.14.10-1-300x225.jpeg" alt="Sketch of the Dashboard" class="wp-image-1610" style="border-width:1px;border-radius:2px"/><figcaption class="wp-element-caption">Sketch of the Dashboard</figcaption></figure>
+<figure class="wp-block-image alignleft size-medium has-custom-border"><img src="/images/blog/WhatsApp-Image-2025-05-14-at-07.14.10-1-300x225.jpeg" alt="Sketch of the Dashboard" class="wp-image-1610 ci-2dde9dd"/><figcaption class="wp-element-caption">Sketch of the Dashboard</figcaption></figure>
 
 <p>To start, I want to mention that while I used a specific AI tool for this project, the process I followed can work with any large language model (LLM) that supports code generation and image understanding.</p>
 

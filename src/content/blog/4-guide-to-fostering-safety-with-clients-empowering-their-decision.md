@@ -28,7 +28,7 @@ featuredImageAlt: "The RSTC triangle cropped to the Safety section at the lower 
 <li><strong>Respect Their Timeline:</strong> Don't rush their decision-making process. Ask, "What kind of timeline are you working with?" or "When would be a good time for you to think this over and reconnect?"</li>
 </ul>
 
-<figure class="wp-block-image alignleft size-full has-custom-border"><img src="/images/blog/rstc-1-e1746565164920.webp" alt="RSTC Safety Block" class="wp-image-1316" style="border-width:5px;border-radius:25px"/></figure>
+<figure class="wp-block-image alignleft size-full has-custom-border"><img src="/images/blog/rstc-1-e1746565164920.webp" alt="RSTC Safety Block" class="wp-image-1316 ci-0040a9a"/></figure>
 
 <p><strong>2. Be Transparent and Predictable (Inform):</strong></p>
 

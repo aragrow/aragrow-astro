@@ -21,7 +21,7 @@ featuredImageAlt: "Cartoon of a scientist in a lab coat and goggles pulling her 
 
 <p>What is VirtualBox? VirtualBox is a powerful, cross-platform virtualization software that allows you to run multiple operating systems (like Windows, Linux, or macOS) simultaneously on a single computer.</p>
 
-<figure class="wp-block-image alignleft size-full" style="margin-right:var(--wp--preset--spacing--80);margin-left:var(--wp--preset--spacing--80)"><img src="/images/blog/virtualbox-e1739052553901.webp" alt="Old large computer running virtualbox and flames coming from the back of the computer. it should be a webp format." class="wp-image-805"/><figcaption class="wp-element-caption">Old large computer running VirtualBox and flames coming from the back of the computer.  it should be a webp format.</figcaption></figure>
+<figure class="wp-block-image alignleft size-full ci-36c2439"><img src="/images/blog/virtualbox-e1739052553901.webp" alt="Old large computer running virtualbox and flames coming from the back of the computer. it should be a webp format." class="wp-image-805"/><figcaption class="wp-element-caption">Old large computer running VirtualBox and flames coming from the back of the computer.  it should be a webp format.</figcaption></figure>
 
 <p>My experience with VirtualBox has been a bit of a mixed bag. It's undeniably powerful, but it's not a perfect solution. Running a virtual machine in VirtualBox can significantly impact your computer's performance, sometimes making it feel sluggish or even unresponsive. However, its strengths lie in its ability to provide a safe sandbox for testing and experimentation.</p>
 
@@ -37,7 +37,7 @@ featuredImageAlt: "Cartoon of a scientist in a lab coat and goggles pulling her 
 
 <p>What is Ubuntu? Ubuntu is a versatile operating system suitable for both beginners and experienced users, and is often used for personal computing, server deployments, and cloud computing.</p>
 
-<figure class="wp-block-image alignright size-full" style="margin-right:var(--wp--preset--spacing--80);margin-left:var(--wp--preset--spacing--80)"><img src="/images/blog/ubuntu-e1739052569848.webp" alt="A humorous cartoon depicting a person with a bewildered expression attempting to install Ubuntu Linux on an antiquated personal computer." class="wp-image-799"/><figcaption class="wp-element-caption">Ubuntu installation on an old PC: A test of patience and perseverance."</figcaption></figure>
+<figure class="wp-block-image alignright size-full ci-36c2439"><img src="/images/blog/ubuntu-e1739052569848.webp" alt="A humorous cartoon depicting a person with a bewildered expression attempting to install Ubuntu Linux on an antiquated personal computer." class="wp-image-799"/><figcaption class="wp-element-caption">Ubuntu installation on an old PC: A test of patience and perseverance."</figcaption></figure>
 
 <p>I have some experience with Ubuntu for years, though professionally I've had more exposure to CentOS. My impression is that Ubuntu boasts a larger community and more readily available support resources, making it a popular choice among developers (though this is based on my perception, not hard data). While Ubuntu is generally considered user-friendly and straightforward for basic tasks, my previous developer experience focused on interacting with servers rather than managing their installation and upkeep.</p>
 
@@ -59,7 +59,7 @@ featuredImageAlt: "Cartoon of a scientist in a lab coat and goggles pulling her 
 
 <p>What is Python?  Python is a versatile, high-level programming language known for its readability and extensive libraries.</p>
 
-<figure class="wp-block-image alignleft size-full" style="margin-right:var(--wp--preset--spacing--80);margin-left:var(--wp--preset--spacing--80)"><img src="/images/blog/cartoon_python_coding_512x512-e1739052535947.webp" alt="" class="wp-image-815"/></figure>
+<figure class="wp-block-image alignleft size-full ci-36c2439"><img src="/images/blog/cartoon_python_coding_512x512-e1739052535947.webp" alt="" class="wp-image-815"/></figure>
 
 <p>One of the things I really appreciate about Python is how incredibly versatile and easy it is to work with modules. Whether you need to crunch numbers with NumPy, wrangle data with Pandas, build a web app with Flask, or explore machine learning with TensorFlow, there's likely a module for it. And the best part is, installing these modules is usually a breeze.</p>
 
@@ -79,7 +79,7 @@ featuredImageAlt: "Cartoon of a scientist in a lab coat and goggles pulling her 
 
 <p>What is MongoDB? MongoDB is a document database that stores data in flexible, JSON-like documents, unlike traditional tables.</p>
 
-<figure class="wp-block-image alignright size-full" style="margin-right:var(--wp--preset--spacing--80);margin-left:var(--wp--preset--spacing--80)"><img src="/images/blog/mongodb_1-e1739052585801.webp" alt="Here is a drawing of boxes piled in a basement with the following labels: Immigration Papers, Grandma's stuff, Uncle Joe's moonshine recipes, Navy stuff, WWII clippings from GrandPa, and some others" class="wp-image-795"/><figcaption class="wp-element-caption">My baseman. No words.</figcaption></figure>
+<figure class="wp-block-image alignright size-full ci-36c2439"><img src="/images/blog/mongodb_1-e1739052585801.webp" alt="Here is a drawing of boxes piled in a basement with the following labels: Immigration Papers, Grandma's stuff, Uncle Joe's moonshine recipes, Navy stuff, WWII clippings from GrandPa, and some others" class="wp-image-795"/><figcaption class="wp-element-caption">My baseman. No words.</figcaption></figure>
 
 <p>Out all the technologies in this post, MongoDB and LLM are the least proficients in my toolbox, I have found MongoDB to be a very easy logical way to store data. Imagine your data is your life memories of important papers, old photos, clippings of the "We Won" newspapers, hand written notes from Dad to Mom, your Grandma crunchy bread recipe, uncle's Juan strawberry brandy secret recipe, your cutting of the 1980 Olympic Hockey team from the Wheaties box, etc...</p>
 
@@ -105,7 +105,7 @@ featuredImageAlt: "Cartoon of a scientist in a lab coat and goggles pulling her 
 
 <p>Basically, LLMs are making computers better at understanding and using language, which is making a lot of things easier and more efficient.  LLMs are used for all sorts of things, like:</p>
 
-<figure class="wp-block-image alignleft size-full" style="margin-right:var(--wp--preset--spacing--80);margin-left:var(--wp--preset--spacing--80)"><img src="/images/blog/llm-e1739052500991.png" alt="Cartoon of lion eating papers" class="wp-image-807"/><figcaption class="wp-element-caption">Cartoon of lion eating papers</figcaption></figure>
+<figure class="wp-block-image alignleft size-full ci-36c2439"><img src="/images/blog/llm-e1739052500991.png" alt="Cartoon of lion eating papers" class="wp-image-807"/><figcaption class="wp-element-caption">Cartoon of lion eating papers</figcaption></figure>
 
 <ul class="wp-block-list"><li>Chatbots: The friendly helpers you chat with on websites.</li>
 

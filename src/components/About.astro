@@ -82,7 +82,7 @@ const awards = [
             decoding="async"
           />
         </div>
-        <div class="section-label" style="margin-top: 28px;">Recognition</div>
+        <div class="section-label section-label--spaced">Recognition</div>
         <div class="awards">
           {
             awards.map((a) =>
@@ -133,6 +133,7 @@ const awards = [
 </section>
 
 <style>
+  .section-label--spaced { margin-top: 28px; }
   /* ── Layout ── */
   .about-three-col {
     display: grid;

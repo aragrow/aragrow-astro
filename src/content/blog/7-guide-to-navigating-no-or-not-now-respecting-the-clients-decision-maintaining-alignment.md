@@ -22,7 +22,7 @@ featuredImageAlt: "Aerial view of a circular hedge maze with a single tree at it
 <li><strong>Avoid Pushing or Arguing:</strong> Do not immediately counter their reasons, try to persuade them to change their mind on the spot, or make them feel guilty. This is initiating against a response and will break down <strong>Respect</strong> and <strong>Safety</strong>.</li>
 </ul>
 
-<figure class="wp-block-image alignright size-medium has-custom-border"><img src="/images/blog/maze_compressed-300x273.webp" alt="Green Maze" class="wp-image-1346" style="border-width:2px;border-radius:25px"/></figure>
+<figure class="wp-block-image alignright size-medium has-custom-border"><img src="/images/blog/maze_compressed-300x273.webp" alt="Green Maze" class="wp-image-1346 ci-63d8217"/></figure>
 
 <p><strong>2. Seek Clarity (If Appropriate and They Are Willing):</strong></p>
 

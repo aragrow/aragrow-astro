@@ -10,7 +10,11 @@ export default defineConfig({
   site: 'https://aragrow.me',
   compressHTML: true,
   devToolbar: { enabled: false },
-  markdown: { rehypePlugins: [rehypeImageA11y] },
+  // Prism marks code tokens with classes. Shiki, the default, writes inline style="" attributes,
+  // which the Content-Security-Policy in firebase.json blocks (no 'unsafe-inline' in style-src).
+  markdown: { rehypePlugins: [rehypeImageA11y], syntaxHighlight: 'prism' },
+  // Always ship CSS as files, never as inline <style> tags, for the same reason.
+  build: { inlineStylesheets: 'never' },
   // Posts that were published under an earlier slug. Static builds emit a redirect page, so an
   // old link keeps working instead of 404ing.
   redirects: {
@@ -25,6 +29,9 @@ export default defineConfig({
   ],
   vite: {
     build: {
+      // Never inline bundled <script>s into the HTML. Every script ships as a file from /_astro/,
+      // so the Content-Security-Policy in firebase.json can drop 'unsafe-inline' from script-src.
+      assetsInlineLimit: 0,
       minify: 'esbuild',
       cssMinify: true,
     },

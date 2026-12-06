@@ -47,7 +47,7 @@ featuredImageAlt: "Colorful cartoon of a man at a retro computer showing the Wor
 
 <h5 class="wp-block-heading">The $100 Fix: A Story About Knowing Your Price</h5>
 
-<blockquote class="wp-block-quote" style="margin-top:0;margin-right:var(--wp--preset--spacing--40);margin-bottom:0;margin-left:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--60)"><p class="has-small-font-size">A BMW breaks down on the side of the road. The owner — frustrated and waiting — is approached by a passing BMW mechanic.</p>
+<blockquote class="wp-block-quote ci-5ec0c73"><p class="has-small-font-size">A BMW breaks down on the side of the road. The owner — frustrated and waiting — is approached by a passing BMW mechanic.</p>
 
 <p class="has-small-font-size">The mechanic takes a quick look, pulls out a screwdriver, turns one screw, and suddenly the car purrs to life.</p>
 

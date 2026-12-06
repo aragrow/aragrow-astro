@@ -50,7 +50,7 @@ featuredImageAlt: "The RSTC triangle cropped to the Client section at the top, s
 <li><strong>Reduced Objections or Question Types Change:</strong> They ask fewer questions about whether the solution <em>can</em> work and more questions about <em>how</em> to make it work <em>for them</em>. Objections may become questions framed as concerns to be addressed before moving forward.</li>
 </ol>
 
-<figure class="wp-block-image alignleft size-full has-custom-border"><img src="/images/blog/rstc-1-e1746565522240.webp" alt="" class="wp-image-1320" style="border-width:5px;border-radius:25px"/></figure>
+<figure class="wp-block-image alignleft size-full has-custom-border"><img src="/images/blog/rstc-1-e1746565522240.webp" alt="" class="wp-image-1320 ci-0040a9a"/></figure>
 
 <p><strong>Leveraging Your Natural Style to Recognize Readiness:</strong></p>
 

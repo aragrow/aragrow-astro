@@ -52,7 +52,7 @@ featuredImageAlt: "Google Calendar showing May 2025 beside a day view with paral
 </li>
 </ul>
 
-<figure class="wp-block-image alignleft size-medium has-custom-border"><img src="/images/blog/Screenshot-2025-05-06-at-16.36.18-286x300.webp" alt="Calendar View" class="wp-image-1339" style="border-width:5px;border-radius:25px"/></figure>
+<figure class="wp-block-image alignleft size-medium has-custom-border"><img src="/images/blog/Screenshot-2025-05-06-at-16.36.18-286x300.webp" alt="Calendar View" class="wp-image-1339 ci-0040a9a"/></figure>
 
 <hr class="wp-block-separator has-alpha-channel-opacity"/>
 

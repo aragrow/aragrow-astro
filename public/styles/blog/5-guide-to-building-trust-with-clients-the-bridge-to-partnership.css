@@ -1,0 +1,4 @@
+/* Styles for /blog/5-guide-to-building-trust-with-clients-the-bridge-to-partnership/. Moved out of the post so the Content-Security-Policy can block inline <style>. */
+.attachment-large{
+max-height: 300px;
+}

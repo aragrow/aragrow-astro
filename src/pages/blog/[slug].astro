@@ -234,6 +234,13 @@ const structuredData = {
     border-radius: 4px; font-size: 0.875em;
   }
   .post-body :global(pre code) { background: none; padding: 0; }
+  /* Prism token colors (classes, not inline styles, so the CSP holds) */
+  .post-body :global(.token.comment), .post-body :global(.token.prolog), .post-body :global(.token.cdata) { color: #94a3b8; font-style: italic; }
+  .post-body :global(.token.keyword), .post-body :global(.token.tag), .post-body :global(.token.selector) { color: #f472b6; }
+  .post-body :global(.token.string), .post-body :global(.token.attr-value), .post-body :global(.token.char) { color: #a5d6ff; }
+  .post-body :global(.token.number), .post-body :global(.token.boolean), .post-body :global(.token.constant) { color: #fbbf24; }
+  .post-body :global(.token.function), .post-body :global(.token.class-name), .post-body :global(.token.attr-name) { color: #c4b5fd; }
+  .post-body :global(.token.operator), .post-body :global(.token.punctuation) { color: #cbd5e1; }
   .post-body :global(img) {
     max-width: 100%; border-radius: 8px;
     border: 1px solid var(--border); margin: 24px 0;
