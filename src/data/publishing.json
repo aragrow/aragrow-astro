@@ -144,6 +144,12 @@
       "publishAt": "2025-05-06T05:00:00.000Z",
       "expireAt": null
     },
+    "/blog/8/": {
+      "type": "listing",
+      "status": "published",
+      "publishAt": null,
+      "expireAt": null
+    },
     "/blog/9-language-guide-reinforcing-your-no-pressure-value-driven-approach/": {
       "type": "post",
       "status": "published",
@@ -304,6 +310,18 @@
       "type": "post",
       "status": "published",
       "publishAt": "2024-03-08T06:00:00.000Z",
+      "expireAt": null
+    },
+    "/blog/cyber-monday-ai-email-alerts-keep-the-blast-radius-small/": {
+      "type": "post",
+      "status": "published",
+      "publishAt": "2026-11-19T11:42:08.185Z",
+      "expireAt": null
+    },
+    "/blog/cyber-monday-customer-issue-reports-lost-in-email/": {
+      "type": "post",
+      "status": "published",
+      "publishAt": "2026-11-19T11:42:08.185Z",
       "expireAt": null
     },
     "/blog/david-arago-as-an-it-executive/": {
