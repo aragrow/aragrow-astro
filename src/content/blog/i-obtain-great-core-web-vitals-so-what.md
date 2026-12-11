@@ -31,8 +31,6 @@ featuredImageAlt: "Lighthouse report showing scores of 98 for Performance, 100 f
 
 <p>By default, a developer is assumed to be an SEO expert, which in most cases is not accurate. So after several conversations, it is decided that we need to engage an SEO expert to help us.</p>
 
-<figure class="wp-block-image"><img src="https://dafdevelopment.com/wp-content/uploads/2022/12/Screenshot-2022-12-17-at-8.55.30-AM-1024x458.png" alt="" class="wp-image-797"/><figcaption class="wp-element-caption">LightHouse Report running in Chrome</figcaption></figure>
-
 <h2 class="wp-block-heading">The SEO Expert</h2>
 
 <p>What is a Search Engine Optimization (SEO) Expert?</p>
@@ -67,11 +65,9 @@ featuredImageAlt: "Lighthouse report showing scores of 98 for Performance, 100 f
 
 <p>Popular Stories Right now</p>
 
-<p><a href="https://dafdevelopment.com/wordpress/decouple-wordpress-now-pros-and-cons-of-decoupled-headless-websites/">Decouple WordPress Now! Pros and Cons of Decoupled Headless Websites</a></p>
+<p><a href="https://aragrow.me/blog/help-now-web-page-analyzers-tool-results-101/">Help Now! Web Page Analyzers Tool Results 101</a></p>
 
-<p><a href="https://dafdevelopment.com/wordpress/help-now-web-page-analyzers-tool-results-101/">Help Now! Web Page Analyzers Tool Results 101</a></p>
-
-<p><a href="https://dafdevelopment.com/wordpress/read-now-performance-budgeting-to-skyrocket-your-wordpress/">Read Now! Performance Budgeting To Skyrocket Your WordPress</a></p>
+<p><a href="https://aragrow.me/blog/read-now-performance-budgeting-to-skyrocket-your-wordpress/">Read Now! Performance Budgeting To Skyrocket Your WordPress</a></p>
 
 <p>Every other feature that the client wants to add to the website is going to take away from the SEO Ranking and User Experience. There is no way around that. So a website with the exact theme, hosted in the same host provider, and accessed from the exact same computer, and developed by the same team, it could obtain lower SEO scores depending on the amount and type of content that is served.</p>
 

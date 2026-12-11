@@ -97,7 +97,7 @@ INSERT INTO wp_posts_to_purge (id) SELECT id FROM wp_posts WHERE post_date &lt; 
 
 <p>Finally, whether you use one methodology or another, it is a good idea to&nbsp;<a href="https://dev.mysql.com/doc/refman/8.0/en/optimize-table.html" target="_blank" rel="noreferrer noopener">optimize</a>&nbsp;your tables. This is similar to the old Defrag in Windows and Mac. This will remove the unused space on the table.</p>
 
-<p>If you liked this post, you may consider reading:&nbsp;<a href="https://dafdevelopment.com/wordpress/my-wordpress-back-end-is-slow-now-what/">My WordPress Back-</a><a href="https://aragrow.me/blog/how-to-manually-purge-a-large-number-of-posts-in-wordpress/">end</a><a href="https://dafdevelopment.com/wordpress/my-wordpress-back-end-is-slow-now-what/"> is Slow. Now what?</a></p>
+<p>If you liked this post, you may consider reading:&nbsp;<a href="https://aragrow.me/blog/how-to-manually-purge-a-large-number-of-posts-in-wordpress/">My WordPress Back-end is Slow. Now what?</a></p>
 
 <h2 class="wp-block-heading">Latest Posts</h2>
 
