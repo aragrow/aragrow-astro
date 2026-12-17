@@ -31,6 +31,76 @@ export interface Review {
 
 export const reviews: Review[] = [
   {
+    slug: 'launch-risk-review',
+    name: 'Launch Risk Review',
+    seoTitle: 'Launch Risk Review | AraGrow LLC',
+    seoDescription:
+      'A fixed-price review of your launch plan before a major feature, plugin or vendor tool goes live on a site that cannot go down. $1,200.',
+    intro:
+      'A new plugin or feature can pass every test and still fail on launch day, because staging rarely carries production-scale data. This review checks your launch plan against the way your site actually runs, before your customers or readers find the problem.',
+    summary: 'For one major launch in the next few weeks, on a site that cannot go down.',
+    forWhom: [
+      "You're about to launch a major feature, plugin or vendor tool.",
+      'A failure would be visible to your customers or readers.',
+      'Testing has happened, but not with production-scale data.',
+      "You're deciding whether to fix a weak tool, buy one off the shelf or pay for a custom build.",
+    ],
+    whatIDo: [
+      'Check whether testing used data and traffic close to production.',
+      'Review the rollout plan: which site goes first, what gets monitored and how fast the change can be switched off.',
+      'Where a tool looks weak, give you a build-vs-buy recommendation with the costs side by side.',
+    ],
+    deliverables: [
+      'A go or no-go checklist for launch day',
+      'The specific risks found, ranked, with a fix for each',
+      'A build-vs-buy recommendation, if one is needed',
+    ],
+    price: '$1,200',
+    scope: 'usually done within one week',
+    category: 'change',
+    proof: {
+      text: 'At a broadcasting company, a newsroom tool passed development and staging, then made stories disappear on the main news site 90 minutes after launch. The site was stable within about an hour, and a custom replacement later rolled out to all seven stations.',
+      linkText: 'Read the launch incident case study',
+      caseStudyId: 'newsroom-incident-build-vs-buy',
+    },
+  },
+  {
+    slug: 'release-process-review',
+    name: 'Release Process Review',
+    seoTitle: 'Release Process Review | AraGrow LLC',
+    seoDescription:
+      'A fixed-price review of how changes reach your live site: version control, test environments, caching and who can push what. $1,500.',
+    intro:
+      "If changes go straight to your live site by hand, every update is a small risk, and the errors land on your customers. This review looks at how changes move from a developer's machine to the public and sets up a process that catches mistakes first.",
+    summary: 'For how every change reaches your live site, when releases are still done by hand.',
+    forWhom: [
+      "Changes go straight to the live site, with no test environment in between.",
+      "Code isn't in version control, or not all of it is.",
+      'Release errors keep reaching customers and take time to fix.',
+      "You pay for a hosting platform but work around its tools instead of using them.",
+    ],
+    whatIDo: [
+      'Walk through how a change gets from a developer to the live site today, step by step.',
+      'Check version control, test environments, caching and who has access to push to production.',
+      'Design a release process that fits your team and your hosting platform, with every change tracked and tested.',
+    ],
+    deliverables: [
+      'A map of your current release process, with the risky steps marked',
+      'A recommended process, from version control to the live site',
+      'A short list of caching and performance fixes for traffic spikes',
+    ],
+    price: '$1,500',
+    scope: 'two weeks, for one site or application',
+    category: 'change',
+    scopeNote:
+      "This review designs the process. It doesn't include migrating your sites or setting up the tooling. If you want help with that work, we can scope it once the plan is set.",
+    proof: {
+      text: "At a broadcasting company with 7 news sites, we moved from manual releases with no Git and no test environment to a tracked, three-environment process on Pantheon. The team was named one of Pantheon's Best in WebOps Top 20 in 2023.",
+      linkText: 'Read the WebOps case study',
+      caseStudyId: 'webops-release-process',
+    },
+  },
+  {
     slug: 'data-migration-review',
     name: 'Data Migration Review',
     seoTitle: 'Data Migration Review | AraGrow LLC',
@@ -64,6 +134,79 @@ export const reviews: Review[] = [
       text: 'At a broadcasting company with about 2,000 employees, I owned the data migration to Dynamics GP, NetSuite, ADP Payroll and ADP Recruitment, including about 20 years of accounting records. Finance and HR had reports they could rely on from launch.',
       linkText: 'Read the data migration case study',
       caseStudyId: 'finance-hr-data-migration',
+    },
+  },
+  {
+    slug: 'architecture-decision-review',
+    name: 'Architecture Decision Review',
+    seoTitle: 'Architecture Decision Review | AraGrow LLC',
+    seoDescription:
+      'A fixed-price, senior outside read on a technical decision your team is split on or a design you are about to approve, with the reasoning written down. $1,200.',
+    intro:
+      'When your team or a vendor is split on a technical approach, the project can stall, or the decision goes to whoever pushes hardest. This review gives every option a fair hearing and leaves you with a documented decision your team can stand behind and come back to later.',
+    summary: 'For teams stuck between two technical approaches, or about to approve a design.',
+    forWhom: [
+      'Your team is split on how to build something important, and the project is stalling.',
+      "A vendor or architect has proposed a design, and you're not sure whether to approve it.",
+      'The wrong choice could mean lost data, downtime or an expensive rebuild.',
+      'Past technical decisions were made in meetings nobody wrote down.',
+    ],
+    whatIDo: [
+      "Hear every side, including the one that seems least likely, and put the options side by side.",
+      'Weigh each option against what matters most to your business, such as data integrity, cost and how hard it is to change later.',
+      'Write up the recommendation and the reasoning, so it can be revisited if requirements change.',
+    ],
+    deliverables: [
+      'A side-by-side comparison of the options, with pros, cons and risks',
+      'A clear recommendation, with the reasoning written down',
+      'A decision record your team can come back to when requirements change',
+    ],
+    price: '$1,200',
+    scope: 'one to two weeks, for one decision',
+    category: 'change',
+    scopeNote:
+      "I give you the recommendation and the reasoning. The final call stays with you, and the review doesn't include building the chosen design.",
+    proof: {
+      text: "At a broadcasting company, the network architect and the development team disagreed on how to build an in-house system where the wrong choice could corrupt data. Every option got a full hearing and the decision was documented. When requirements changed, the notes let the team bring back the architect's best ideas.",
+      linkText: 'Read the team disagreement case study',
+      caseStudyId: 'team-disagreement-decision',
+    },
+  },
+  {
+    slug: 'website-hosting-review',
+    name: 'Website & Hosting Review',
+    seoTitle: 'Website & Hosting Review | AraGrow LLC',
+    seoDescription:
+      'A fixed-price review of what your website and the servers behind it really cost to run and protect, and which setup fits your team: managed hosting, WordPress with a fast front end, or a static site. $1,800.',
+    intro:
+      'If your website and servers need a caching layer, a firewall, constant plugin updates and weekend calls just to stay fast and safe, the setup may be costing more than it should. This review adds up the real cost of what you run today and recommends the setup your team can actually maintain.',
+    summary: 'For companies whose website or servers take more cost and upkeep than they should.',
+    forWhom: [
+      'Your websites or databases run on servers your team manages, or on hosting nobody has reviewed in years.',
+      'The site slows down when traffic spikes or a plugin changes.',
+      'You pay for caching, security plugins or a firewall just to keep it standing, and your team gets called on weekends.',
+      "You're not sure whether to stay on WordPress, go headless or move to a static site.",
+    ],
+    whatIDo: [
+      'Add up the real cost of what you run today: staff time, servers, plugins, security, caching, backups and on-call.',
+      'Map who publishes content, how often and how much they rely on the editor.',
+      'Compare managed hosting, WordPress behind a fast static front end and a fully static site, then recommend the one your team can run, including when WordPress is still the right answer.',
+    ],
+    deliverables: [
+      'A written cost comparison of your current setup and the options',
+      'A recommendation with the trade-offs for your team',
+      'A migration outline if a change makes sense',
+    ],
+    price: '$1,800',
+    scope: 'two to three weeks, for one website and the servers behind it',
+    category: 'change',
+    scopeNote:
+      "This is a cost and platform review. It doesn't include designing new infrastructure or rebuilding the site; either can be scoped as a separate project once the plan is set.",
+    proof: {
+      text: 'At a broadcasting company with 7 websites, this kind of review showed that self-hosting cost about $250,000 a year, while managed hosting cost about $125,000 and ended weekend on-call calls. On my own site, moving from WordPress to a static site took mobile PageSpeed from a range of 65 to 75 to a consistent 98.',
+      linkText: 'Read the hosting case study',
+      caseStudyId: 'broadcasting-managed-hosting',
+      more: [{ linkText: 'Read how I moved my own site off WordPress', caseStudyId: 'aragrow-astro-ai-cms' }],
     },
   },
   {
@@ -139,182 +282,39 @@ export const reviews: Review[] = [
     },
   },
   {
-    slug: 'website-hosting-review',
-    name: 'Website & Hosting Review',
-    seoTitle: 'Website & Hosting Review | AraGrow LLC',
+    slug: 'vendor-accountability-review',
+    name: 'Vendor Accountability Review',
+    seoTitle: 'Vendor Accountability Review | AraGrow LLC',
     seoDescription:
-      'A fixed-price review of what your website and the servers behind it really cost to run and protect, and which setup fits your team: managed hosting, WordPress with a fast front end, or a static site. $1,800.',
+      'A fixed-price review of every technology vendor you depend on: who owns each relationship, where issues stall and where costs creep. $1,500.',
     intro:
-      'If your website and servers need a caching layer, a firewall, constant plugin updates and weekend calls just to stay fast and safe, the setup may be costing more than it should. This review adds up the real cost of what you run today and recommends the setup your team can actually maintain.',
-    summary: 'For companies whose website or servers take more cost and upkeep than they should.',
+      'Most growing companies rely on a mix of vendors, from hosting and data feeds to payroll, accounting and outside developers. When nobody owns those relationships, problems bounce between vendors and costs creep up. This review maps every vendor you depend on and gives each one a clear owner.',
+    summary: 'For companies where vendor problems bounce around because nobody owns the relationship.',
     forWhom: [
-      'Your websites or databases run on servers your team manages, or on hosting nobody has reviewed in years.',
-      'The site slows down when traffic spikes or a plugin changes.',
-      'You pay for caching, security plugins or a firewall just to keep it standing, and your team gets called on weekends.',
-      "You're not sure whether to stay on WordPress, go headless or move to a static site.",
+      'You rely on several technology vendors, and nobody owns all of those relationships.',
+      'Support tickets and vendor issues sit unresolved because nobody is sure who should push.',
+      "You're paying for tools or services you're not sure you still use.",
+      'You bring in outside specialists, but scope and hand-offs are loose.',
     ],
     whatIDo: [
-      'Add up the real cost of what you run today: staff time, servers, plugins, security, caching, backups and on-call.',
-      'Map who publishes content, how often and how much they rely on the editor.',
-      'Compare managed hosting, WordPress behind a fast static front end and a fully static site, then recommend the one your team can run, including when WordPress is still the right answer.',
+      'List every technology vendor you depend on, what each one does and what it costs.',
+      'Find where issues stall, where services overlap and which contracts renew soon.',
+      'Assign an owner and an escalation path for each vendor, and set simple rules for bringing in specialists.',
     ],
     deliverables: [
-      'A written cost comparison of your current setup and the options',
-      'A recommendation with the trade-offs for your team',
-      'A migration outline if a change makes sense',
-    ],
-    price: '$1,800',
-    scope: 'two to three weeks, for one website and the servers behind it',
-    category: 'change',
-    scopeNote:
-      "This is a cost and platform review. It doesn't include designing new infrastructure or rebuilding the site; either can be scoped as a separate project once the plan is set.",
-    proof: {
-      text: 'At a broadcasting company with 7 websites, this kind of review showed that self-hosting cost about $250,000 a year, while managed hosting cost about $125,000 and ended weekend on-call calls. On my own site, moving from WordPress to a static site took mobile PageSpeed from a range of 65 to 75 to a consistent 98.',
-      linkText: 'Read the hosting case study',
-      caseStudyId: 'broadcasting-managed-hosting',
-      more: [{ linkText: 'Read how I moved my own site off WordPress', caseStudyId: 'aragrow-astro-ai-cms' }],
-    },
-  },
-  {
-    slug: 'release-process-review',
-    name: 'Release Process Review',
-    seoTitle: 'Release Process Review | AraGrow LLC',
-    seoDescription:
-      'A fixed-price review of how changes reach your live site: version control, test environments, caching and who can push what. $1,500.',
-    intro:
-      "If changes go straight to your live site by hand, every update is a small risk, and the errors land on your customers. This review looks at how changes move from a developer's machine to the public and sets up a process that catches mistakes first.",
-    summary: 'For how every change reaches your live site, when releases are still done by hand.',
-    forWhom: [
-      "Changes go straight to the live site, with no test environment in between.",
-      "Code isn't in version control, or not all of it is.",
-      'Release errors keep reaching customers and take time to fix.',
-      "You pay for a hosting platform but work around its tools instead of using them.",
-    ],
-    whatIDo: [
-      'Walk through how a change gets from a developer to the live site today, step by step.',
-      'Check version control, test environments, caching and who has access to push to production.',
-      'Design a release process that fits your team and your hosting platform, with every change tracked and tested.',
-    ],
-    deliverables: [
-      'A map of your current release process, with the risky steps marked',
-      'A recommended process, from version control to the live site',
-      'A short list of caching and performance fixes for traffic spikes',
+      'A vendor map with cost, contract dates and an owner for each relationship',
+      'A list of overlaps, stalled issues and cost savings worth pursuing',
+      'An escalation path for each critical vendor',
     ],
     price: '$1,500',
-    scope: 'two weeks, for one site or application',
-    category: 'change',
-    scopeNote:
-      "This review designs the process. It doesn't include migrating your sites or setting up the tooling. If you want help with that work, we can scope it once the plan is set.",
-    proof: {
-      text: "At a broadcasting company with 7 news sites, we moved from manual releases with no Git and no test environment to a tracked, three-environment process on Pantheon. The team was named one of Pantheon's Best in WebOps Top 20 in 2023.",
-      linkText: 'Read the WebOps case study',
-      caseStudyId: 'webops-release-process',
-    },
-  },
-  {
-    slug: 'launch-risk-review',
-    name: 'Launch Risk Review',
-    seoTitle: 'Launch Risk Review | AraGrow LLC',
-    seoDescription:
-      'A fixed-price review of your launch plan before a major feature, plugin or vendor tool goes live on a site that cannot go down. $1,200.',
-    intro:
-      'A new plugin or feature can pass every test and still fail on launch day, because staging rarely carries production-scale data. This review checks your launch plan against the way your site actually runs, before your customers or readers find the problem.',
-    summary: 'For one major launch in the next few weeks, on a site that cannot go down.',
-    forWhom: [
-      "You're about to launch a major feature, plugin or vendor tool.",
-      'A failure would be visible to your customers or readers.',
-      'Testing has happened, but not with production-scale data.',
-      "You're deciding whether to fix a weak tool, buy one off the shelf or pay for a custom build.",
-    ],
-    whatIDo: [
-      'Check whether testing used data and traffic close to production.',
-      'Review the rollout plan: which site goes first, what gets monitored and how fast the change can be switched off.',
-      'Where a tool looks weak, give you a build-vs-buy recommendation with the costs side by side.',
-    ],
-    deliverables: [
-      'A go or no-go checklist for launch day',
-      'The specific risks found, ranked, with a fix for each',
-      'A build-vs-buy recommendation, if one is needed',
-    ],
-    price: '$1,200',
-    scope: 'usually done within one week',
-    category: 'change',
-    proof: {
-      text: 'At a broadcasting company, a newsroom tool passed development and staging, then made stories disappear on the main news site 90 minutes after launch. The site was stable within about an hour, and a custom replacement later rolled out to all seven stations.',
-      linkText: 'Read the launch incident case study',
-      caseStudyId: 'newsroom-incident-build-vs-buy',
-    },
-  },
-  {
-    slug: 'architecture-decision-review',
-    name: 'Architecture Decision Review',
-    seoTitle: 'Architecture Decision Review | AraGrow LLC',
-    seoDescription:
-      'A fixed-price, senior outside read on a technical decision your team is split on or a design you are about to approve, with the reasoning written down. $1,200.',
-    intro:
-      'When your team or a vendor is split on a technical approach, the project can stall, or the decision goes to whoever pushes hardest. This review gives every option a fair hearing and leaves you with a documented decision your team can stand behind and come back to later.',
-    summary: 'For teams stuck between two technical approaches, or about to approve a design.',
-    forWhom: [
-      'Your team is split on how to build something important, and the project is stalling.',
-      "A vendor or architect has proposed a design, and you're not sure whether to approve it.",
-      'The wrong choice could mean lost data, downtime or an expensive rebuild.',
-      'Past technical decisions were made in meetings nobody wrote down.',
-    ],
-    whatIDo: [
-      "Hear every side, including the one that seems least likely, and put the options side by side.",
-      'Weigh each option against what matters most to your business, such as data integrity, cost and how hard it is to change later.',
-      'Write up the recommendation and the reasoning, so it can be revisited if requirements change.',
-    ],
-    deliverables: [
-      'A side-by-side comparison of the options, with pros, cons and risks',
-      'A clear recommendation, with the reasoning written down',
-      'A decision record your team can come back to when requirements change',
-    ],
-    price: '$1,200',
-    scope: 'one to two weeks, for one decision',
-    category: 'change',
-    scopeNote:
-      "I give you the recommendation and the reasoning. The final call stays with you, and the review doesn't include building the chosen design.",
-    proof: {
-      text: "At a broadcasting company, the network architect and the development team disagreed on how to build an in-house system where the wrong choice could corrupt data. Every option got a full hearing and the decision was documented. When requirements changed, the notes let the team bring back the architect's best ideas.",
-      linkText: 'Read the team disagreement case study',
-      caseStudyId: 'team-disagreement-decision',
-    },
-  },
-  {
-    slug: 'access-control-review',
-    name: 'Access Control Review',
-    seoTitle: 'Access Control Review | AraGrow LLC',
-    seoDescription:
-      'A fixed-price review of who has access to what, how access is added and removed as people join and leave, and whether every change is recorded. $2,250.',
-    intro:
-      "When people join and leave, their access to your systems should change with them. In many growing companies it depends on emails, spreadsheets and whoever remembers. This review shows who has access to what, how it gets added and removed, and whether there's a record of every change.",
-    summary: "For companies that can't say for sure whether former employees still have access.",
-    forWhom: [
-      'Your company has several locations, brands or business units, and access spans more than one of them.',
-      'New hires and departures are handled through emails, spreadsheets or whoever remembers.',
-      "You're facing an audit, or an acquisition is about to make the setup harder to track.",
-      "Nobody can answer \"Does anyone who left still have access?\" with confidence.",
-    ],
-    whatIDo: [
-      'Map how access is granted and removed today, from hire to exit, including who signs off and where it is recorded.',
-      'Check a sample of key systems against recent departures to see whether access was actually removed.',
-      'Find the gaps, such as a missing audit trail, shared accounts, access that never expires and steps that depend on one person.',
-    ],
-    deliverables: [
-      'A written map of your hire-to-exit access process, with the gaps marked',
-      'A ranked list of fixes, starting with the biggest exposure',
-      'A recommendation on whether a simple internal tool, an existing product or a process change is the right fix',
-    ],
-    price: '$2,250',
-    scope: 'three weeks, covering up to 10 key systems',
+    scope: 'two weeks, covering up to 15 vendors',
     category: 'risk',
     scopeNote:
-      "This is a process and ownership review, not a security audit. It doesn't include penetration testing or compliance certifications such as SOC 2. If you need those, I'll help you scope the work and choose a specialist firm.",
+      "This review doesn't include negotiating contracts or switching vendors. If the review shows a change is worth making, that can be the next piece of work.",
     proof: {
-      text: 'At a broadcasting company with about 2,000 employees across 75 business units, nobody could reliably track who held which access. A simple system with a full audit trail went into everyday use and saved about 100 hours a month.',
-      linkText: 'Read the access control case study',
-      caseStudyId: 'access-control-new-developer',
+      text: 'At a broadcasting company, I was the single technical contact for the hosting provider, the Associated Press feed, enterprise systems such as NetSuite and ADP, and on-demand specialists. Every vendor knew who to contact, and problems stopped bouncing between people.',
+      linkText: 'Read the vendor management case study',
+      caseStudyId: 'vendor-management',
     },
   },
   {
@@ -354,6 +354,42 @@ export const reviews: Review[] = [
     },
   },
   {
+    slug: 'access-control-review',
+    name: 'Access Control Review',
+    seoTitle: 'Access Control Review | AraGrow LLC',
+    seoDescription:
+      'A fixed-price review of who has access to what, how access is added and removed as people join and leave, and whether every change is recorded. $2,250.',
+    intro:
+      "When people join and leave, their access to your systems should change with them. In many growing companies it depends on emails, spreadsheets and whoever remembers. This review shows who has access to what, how it gets added and removed, and whether there's a record of every change.",
+    summary: "For companies that can't say for sure whether former employees still have access.",
+    forWhom: [
+      'Your company has several locations, brands or business units, and access spans more than one of them.',
+      'New hires and departures are handled through emails, spreadsheets or whoever remembers.',
+      "You're facing an audit, or an acquisition is about to make the setup harder to track.",
+      "Nobody can answer \"Does anyone who left still have access?\" with confidence.",
+    ],
+    whatIDo: [
+      'Map how access is granted and removed today, from hire to exit, including who signs off and where it is recorded.',
+      'Check a sample of key systems against recent departures to see whether access was actually removed.',
+      'Find the gaps, such as a missing audit trail, shared accounts, access that never expires and steps that depend on one person.',
+    ],
+    deliverables: [
+      'A written map of your hire-to-exit access process, with the gaps marked',
+      'A ranked list of fixes, starting with the biggest exposure',
+      'A recommendation on whether a simple internal tool, an existing product or a process change is the right fix',
+    ],
+    price: '$2,250',
+    scope: 'three weeks, covering up to 10 key systems',
+    category: 'risk',
+    scopeNote:
+      "This is a process and ownership review, not a security audit. It doesn't include penetration testing or compliance certifications such as SOC 2. If you need those, I'll help you scope the work and choose a specialist firm.",
+    proof: {
+      text: 'At a broadcasting company with about 2,000 employees across 75 business units, nobody could reliably track who held which access. A simple system with a full audit trail went into everyday use and saved about 100 hours a month.',
+      linkText: 'Read the access control case study',
+      caseStudyId: 'access-control-new-developer',
+    },
+  },
+  {
     slug: 'disaster-recovery-review',
     name: 'Disaster Recovery Review',
     seoTitle: 'Disaster Recovery Review | AraGrow LLC',
@@ -387,42 +423,6 @@ export const reviews: Review[] = [
       text: 'At a broadcasting company with 7 news websites, I represented the development team on a disaster recovery committee. We mapped every recovery step to an owner across the network and development teams and scheduled a weekend failover test.',
       linkText: 'Read the disaster recovery case study',
       caseStudyId: 'disaster-recovery-plan',
-    },
-  },
-  {
-    slug: 'vendor-accountability-review',
-    name: 'Vendor Accountability Review',
-    seoTitle: 'Vendor Accountability Review | AraGrow LLC',
-    seoDescription:
-      'A fixed-price review of every technology vendor you depend on: who owns each relationship, where issues stall and where costs creep. $1,500.',
-    intro:
-      'Most growing companies rely on a mix of vendors, from hosting and data feeds to payroll, accounting and outside developers. When nobody owns those relationships, problems bounce between vendors and costs creep up. This review maps every vendor you depend on and gives each one a clear owner.',
-    summary: 'For companies where vendor problems bounce around because nobody owns the relationship.',
-    forWhom: [
-      'You rely on several technology vendors, and nobody owns all of those relationships.',
-      'Support tickets and vendor issues sit unresolved because nobody is sure who should push.',
-      "You're paying for tools or services you're not sure you still use.",
-      'You bring in outside specialists, but scope and hand-offs are loose.',
-    ],
-    whatIDo: [
-      'List every technology vendor you depend on, what each one does and what it costs.',
-      'Find where issues stall, where services overlap and which contracts renew soon.',
-      'Assign an owner and an escalation path for each vendor, and set simple rules for bringing in specialists.',
-    ],
-    deliverables: [
-      'A vendor map with cost, contract dates and an owner for each relationship',
-      'A list of overlaps, stalled issues and cost savings worth pursuing',
-      'An escalation path for each critical vendor',
-    ],
-    price: '$1,500',
-    scope: 'two weeks, covering up to 15 vendors',
-    category: 'risk',
-    scopeNote:
-      "This review doesn't include negotiating contracts or switching vendors. If the review shows a change is worth making, that can be the next piece of work.",
-    proof: {
-      text: 'At a broadcasting company, I was the single technical contact for the hosting provider, the Associated Press feed, enterprise systems such as NetSuite and ADP, and on-demand specialists. Every vendor knew who to contact, and problems stopped bouncing between people.',
-      linkText: 'Read the vendor management case study',
-      caseStudyId: 'vendor-management',
     },
   },
 ];
