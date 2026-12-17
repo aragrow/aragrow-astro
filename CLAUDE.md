@@ -85,7 +85,7 @@ Never use these — they are instant AI tells:
 ## Project Context
 
 - Site: aragrow.me — David's title is Fractional Director of Application Development (changed from Fractional CTO in December 2026). Target growing businesses; don't mention a revenue range.
-- Pricing: ongoing work is $100/hour, billed monthly, no minimums. The 30-day audit stays a fixed $3,000, and the fixed-price reviews keep their listed prices.
+- Pricing: ongoing work is $100/hour, billed monthly, with a 5-hour monthly minimum ($500); unused hours carry over for one month. The 30-day audit stays a fixed $3,000, and the fixed-price reviews keep their listed prices.
 - Owner: David Aragó (note the accent)
 - Primary CTA: "Book a 30-minute conversation"
 - Key differentiator: David works directly with clients — no account managers, no handoffs

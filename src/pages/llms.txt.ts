@@ -32,7 +32,7 @@ export const GET: APIRoute = async () => {
   lines.push('');
   lines.push('> Fractional Director of Application Development for growing businesses: hands-on leadership of the software a business runs on, without the full-time overhead.');
   lines.push('');
-  lines.push('AraGrow is run by David Aragó, based in Minneapolis with bilingual fluency in English and Spanish. David works directly with clients: no account managers, no handoffs. Services include a 30-day technology audit, fixed-price reviews of one specific problem, and ongoing engagements billed at $100 an hour.');
+  lines.push('AraGrow is run by David Aragó, based in Minneapolis with bilingual fluency in English and Spanish. David works directly with clients: no account managers, no handoffs. Services include a 30-day technology audit, fixed-price reviews of one specific problem, and ongoing engagements billed at $100 an hour with a 5-hour monthly minimum.');
   lines.push('');
 
   section(lines, 'Core pages', [
