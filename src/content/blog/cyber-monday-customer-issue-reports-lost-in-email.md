@@ -3,7 +3,6 @@ title: "Cyber Monday: Don't Let Five Customer Issue Reports Get Lost in a Hundre
 date: "2026-11-19"
 slug: "cyber-monday-customer-issue-reports-lost-in-email"
 author: "David Arago"
-sticky: true
 categories: ["Blog", "Zero Panic Black Friday"]
 excerpt: "Five customers report a broken checkout in five different ways, buried in a hundred other emails. For this Cyber Monday, set up a free Gmail filter. Next season, an AI assistant can catch the reports a filter misses."
 featuredImage: "/images/blog/cyber-monday-missed-checkout-error-emails.webp"

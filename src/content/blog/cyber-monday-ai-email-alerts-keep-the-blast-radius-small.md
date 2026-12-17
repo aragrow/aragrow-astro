@@ -3,7 +3,6 @@ title: "Cyber Monday AI Email Alerts: Keep the Blast Radius Small"
 date: "2026-11-19"
 slug: "cyber-monday-ai-email-alerts-keep-the-blast-radius-small"
 author: "David Arago"
-sticky: true
 categories: ["Blog", "Zero Panic Black Friday"]
 excerpt: "Before an AI assistant watches your inbox for checkout problem reports, limit what it can see and do, decide where customers report problems, and plan for what it will miss."
 featuredImage: "/images/blog/cyber-monday-ai-email-alerts-blast-radius.webp"

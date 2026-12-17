@@ -3,7 +3,6 @@ title: "Zero Panic Black Friday: Communication Plan"
 date: "2026-11-05"
 slug: "zero-panic-black-friday-communication-plan"
 author: "David Arago"
-sticky: true
 categories: ["Blog", "Zero Panic Black Friday"]
 excerpt: "Build a Black Friday and Cyber Monday communication plan: an owner, backup, and vendor for every area, with every number tested before the weekend."
 featuredImage: "/images/blog/zero-panic-black-friday-communication-plan.webp"

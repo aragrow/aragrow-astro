@@ -3,7 +3,6 @@ title: "Zero Panic Black Friday: Customer Communication Plan"
 date: "2026-11-06"
 slug: "zero-panic-black-friday-customer-communication-plan"
 author: "David Arago"
-sticky: true
 categories: ["Blog", "Zero Panic Black Friday"]
 excerpt: "The customer half of a Black Friday communication plan: three incident levels, channels that work when the site doesn't, and seven messages written and approved in November."
 featuredImage: "/images/blog/zero-panic-black-friday-customer-communication-plan.webp"
