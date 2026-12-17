@@ -306,6 +306,12 @@
       "publishAt": "2024-03-08T06:00:00.000Z",
       "expireAt": null
     },
+    "/blog/cross-site-scripting-a-hidden-note-in-plain-sight/": {
+      "type": "post",
+      "status": "draft",
+      "publishAt": null,
+      "expireAt": null
+    },
     "/blog/custom-cms-development-for-tv-stations-streamlining-content-integration-and-management/": {
       "type": "post",
       "status": "published",
@@ -462,6 +468,18 @@
       "publishAt": "2023-10-02T05:00:00.000Z",
       "expireAt": null
     },
+    "/blog/old-links-expired-domains-hidden-risk/": {
+      "type": "post",
+      "status": "draft",
+      "publishAt": null,
+      "expireAt": null
+    },
+    "/blog/one-small-flaw-a-lot-of-access/": {
+      "type": "post",
+      "status": "draft",
+      "publishAt": null,
+      "expireAt": null
+    },
     "/blog/pagespeed-insights-api-langgraph-project-requirements-v1/": {
       "type": "post",
       "status": "published",
@@ -550,6 +568,12 @@
       "type": "post",
       "status": "published",
       "publishAt": "2025-07-01T05:00:00.000Z",
+      "expireAt": null
+    },
+    "/blog/three-little-websites-and-the-wolf/": {
+      "type": "post",
+      "status": "draft",
+      "publishAt": null,
       "expireAt": null
     },
     "/blog/time-flies/": {
