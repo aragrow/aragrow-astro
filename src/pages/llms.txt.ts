@@ -30,13 +30,13 @@ export const GET: APIRoute = async () => {
   const lines: string[] = [];
   lines.push('# AraGrow');
   lines.push('');
-  lines.push('> Fractional CTO services for businesses between $5M and $10M in revenue: hands-on technology leadership without the full-time overhead.');
+  lines.push('> Fractional Director of Application Development for growing businesses: hands-on leadership of the software a business runs on, without the full-time overhead.');
   lines.push('');
-  lines.push('AraGrow is run by David Aragó, based in Minneapolis with bilingual fluency in English and Spanish. David works directly with clients: no account managers, no handoffs. Services include a 30-day technology audit, fixed-price reviews of one specific problem, and ongoing fractional CTO engagements, most running $1,500 to $3,000 a month.');
+  lines.push('AraGrow is run by David Aragó, based in Minneapolis with bilingual fluency in English and Spanish. David works directly with clients: no account managers, no handoffs. Services include a 30-day technology audit, fixed-price reviews of one specific problem, and ongoing engagements billed at $100 an hour.');
   lines.push('');
 
   section(lines, 'Core pages', [
-    { url: '/', title: 'Home', desc: "Overview of AraGrow's fractional CTO services" },
+    { url: '/', title: 'Home', desc: "Overview of AraGrow's fractional application development leadership" },
     { url: '/how-i-work/', title: 'How I Work', desc: 'Engagement model, working principles, and pricing' },
     { url: '/services/', title: 'Services', desc: 'Fixed-price reviews for one specific problem, with prices' },
     { url: '/30-day-audit/', title: '30-Day Technology Audit', desc: 'What the audit covers, deliverables, and pricing (up to $3,000)' },

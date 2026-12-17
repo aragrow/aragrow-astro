@@ -53,7 +53,7 @@ Never use these — they are instant AI tells:
   - If you find yourself writing a three-item parallel structure to close a paragraph, rewrite it as a direct sentence.
 
 - **Em-dashes used as commas, prepositions, or parentheses** — don't substitute em-dashes (—) for a word that belongs there. AI uses them to create rhythm where plain grammar would do the job. Use a comma, a colon, a preposition, or actual parentheses instead.
-  - Bad (replacing "with"): "I help businesses close that gap — hands-on fractional CTO leadership." → "I help businesses close that gap with hands-on fractional CTO leadership."
+  - Bad (replacing "with"): "I help businesses close that gap — hands-on application development leadership." → "I help businesses close that gap with hands-on application development leadership."
   - Bad (enclosing a list): "Senior leadership — strategy, decisions, roadmap — on a part-time basis." → "Senior leadership (strategy, decisions, roadmap) on a part-time basis."
   - Bad (replacing a comma): "The old model—hire more writers to chase more pageviews—is breaking down." → "The old model (hire more writers, chase more pageviews) is breaking down."
   - When you write an em-dash, ask: what word is it replacing? If it's replacing "with," "through," "by," "including," or a comma, use that word instead.
@@ -84,7 +84,8 @@ Never use these — they are instant AI tells:
 
 ## Project Context
 
-- Site: aragrow.me — fractional CTO services targeting $5M–$10M revenue businesses
+- Site: aragrow.me — David's title is Fractional Director of Application Development (changed from Fractional CTO in December 2026). Target growing businesses; don't mention a revenue range.
+- Pricing: ongoing work is $100/hour, billed monthly, no minimums. The 30-day audit stays a fixed $3,000, and the fixed-price reviews keep their listed prices.
 - Owner: David Aragó (note the accent)
 - Primary CTA: "Book a 30-minute conversation"
 - Key differentiator: David works directly with clients — no account managers, no handoffs

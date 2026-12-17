@@ -171,7 +171,7 @@ export const caseStudies: CaseStudy[] = [
     status: 'in-progress',
     organizationLabel: 'Client',
     organization: 'Jill of All Trades, a vacation rental cleaning business',
-    role: 'Fractional CTO, AraGrow LLC',
+    role: 'Fractional Director of Application Development, AraGrow LLC',
     problem: [
       "Jill, the owner, runs the business and does much of the work herself. She fields a constant stream of calls: new inquiries, rescheduling requests and cleaners who can't make a shift. With so much routine traffic, calls that could become new work get missed. Every quote is also built by hand, even for people who are only browsing.",
     ],
