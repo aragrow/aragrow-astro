@@ -15,9 +15,44 @@ import { reviewHref } from '../data/reviews';
 
       <p class="icp-fitnote">
         <span class="icp-fitnote-dot" aria-hidden="true"></span>
-        <strong>20–40 people</strong> ·
-        developers or vendors building your software, and nobody senior leading them
+        <strong>Developers or vendors are building your software, and nobody senior is leading them</strong>
       </p>
+
+      <p class="icp-fit-label">You're probably a fit if:</p>
+      <ul class="icp-pricing icp-fitlist">
+        <li>Your developer just quit, or you worry about the day they do</li>
+        <li>Your agency's project is late and nobody can tell you why</li>
+        <li>A migration or rebuild is coming and nobody is leading it</li>
+        <li>You pay for software work every month and can't tell what you got</li>
+      </ul>
+
+      <p class="icp-fit-label">Probably not if:</p>
+      <ul class="icp-pricing icp-fitlist">
+        <li>You need IT support for laptops, email and networks</li>
+        <li>You want a full-time or co-founder CTO</li>
+        <li>You only need a developer to write code</li>
+      </ul>
+      <p class="icp-fitnote-escape">
+        If you're not an exact fit, <a href="/contact">reach out anyway</a>. I'd rather point you somewhere
+        useful than let you keep searching.
+      </p>
+
+      <p class="icp-fit-label">What it costs:</p>
+      <ul class="icp-pricing">
+        <li>
+          <strong>30-day technology audit: up to $3,000.</strong>
+          Defined scope, specific deliverables, clear picture of where things stand.
+          <a href="/30-day-audit" class="icp-pricing-link">See what the audit includes</a>
+          <span class="icp-opt-out">14-day opt-out if the engagement isn't the right fit.</span>
+        </li>
+        <li>
+          <strong>Ongoing work: $100/hour.</strong>
+          Billed monthly, no minimums. Ten hours a month is $1,000.
+        </li>
+        <li class="icp-pricing-nudge">
+          Not sure which fits? <a href="/contact">Start with the audit.</a>
+        </li>
+      </ul>
       <p class="icp-fitnote-alongside">
         Already have a CTO or IT Director? I run application work for them, such as a migration, a
         rebuild or a development team that needs a lead. <a href="/how-i-work#alongside">See how that works</a>
@@ -34,26 +69,6 @@ import { reviewHref } from '../data/reviews';
         Already have vendors and nobody owns the relationships? That is its own fixed-price
         review. <a href={reviewHref('vendor-accountability-review')}>See the Vendor
         Accountability Review</a>
-      </p>
-
-      <ul class="icp-pricing">
-        <li>
-          <strong>30-day technology audit: up to $3,000.</strong>
-          Defined scope, specific deliverables, clear picture of where things stand.
-          <a href="/30-day-audit" class="icp-pricing-link">See what the audit includes</a>
-          <span class="icp-opt-out">14-day opt-out if the engagement isn't the right fit.</span>
-        </li>
-        <li>
-          <strong>Ongoing work: $100/hour.</strong>
-          Billed monthly, no minimums.
-        </li>
-        <li class="icp-pricing-nudge">
-          Not sure which fits? <a href="/contact">Start with the audit.</a>
-        </li>
-      </ul>
-      <p class="icp-fitnote-escape">
-        If you're not an exact fit, <a href="/contact">reach out anyway</a>. I'd rather point you somewhere
-        useful than let you keep searching.
       </p>
 
       <a href="/contact" class="icp-cta">
@@ -165,7 +180,7 @@ import { reviewHref } from '../data/reviews';
 
   /* ──────────────── Fit note ──────────────── */
   .icp-fitnote {
-    display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+    display: flex; align-items: flex-start; gap: 8px;
     margin: 18px 0 0;
     font-size: 0.85rem; color: var(--muted);
   }
@@ -180,6 +195,11 @@ import { reviewHref } from '../data/reviews';
     list-style: none; padding: 0; margin: 18px 0 0;
     display: flex; flex-direction: column; gap: 10px;
   }
+  .icp-fit-label {
+    margin: 20px 0 0;
+    font-size: 0.92rem; font-weight: 600; color: var(--text);
+  }
+  .icp-fitlist { margin-top: 8px; gap: 4px; }
   .icp-pricing li {
     font-size: 0.92rem; line-height: 1.6;
     color: var(--muted);
@@ -242,7 +262,7 @@ import { reviewHref } from '../data/reviews';
   .icp-fitnote-escape a:hover { color: var(--teal); }
   .icp-fitnote-dot {
     width: 8px; height: 8px; border-radius: 50%;
-    background: var(--teal); flex-shrink: 0;
+    background: var(--teal); flex-shrink: 0; margin-top: 6px;
     box-shadow: 0 0 0 4px rgba(123,24,24,0.12);
     animation: icp-pulse 2.4s ease-in-out infinite;
   }
